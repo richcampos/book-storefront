@@ -1,5 +1,4 @@
 import React from 'react';
-import { BookOpen, Award } from 'lucide-react';
 
 interface Book3DShowcaseProps {
   onOpenReader: () => void;
@@ -19,14 +18,14 @@ export const Book3DShowcase: React.FC<Book3DShowcaseProps> = ({ onOpenReader }) 
         role="button"
         tabIndex={0}
         onKeyDown={(e) => e.key === 'Enter' && onOpenReader()}
-        aria-label="Leer vista previa del Capítulo 1 de Cadencia Profunda"
+        aria-label="Leer el Capítulo 1 de 5 Reglas de Oro de Campos"
         className="perspective-1200 cursor-pointer group relative my-2"
       >
         <div className="relative w-[280px] sm:w-[330px] h-[410px] sm:h-[470px] book-tilt shadow-book rounded-r-xl rounded-l-[4px] bg-[#141619] text-alabaster border border-obsidian/20 flex flex-col justify-between p-6 sm:p-7 overflow-hidden">
           {/* Full-Bleed Uploaded Artwork Background */}
           <img
             src="IMG_0278.jpeg"
-            alt="Portada de Cadencia Profunda"
+            alt="Portada de 5 Reglas de Oro de Campos"
             className="absolute inset-0 w-full h-full object-cover object-center z-0 transition-transform duration-700 group-hover:scale-[1.03]"
           />
 
@@ -51,7 +50,7 @@ export const Book3DShowcase: React.FC<Book3DShowcaseProps> = ({ onOpenReader }) 
         className="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-obsidian/70 hover:text-vermilion transition-colors group"
       >
         <span className="w-2 h-2 rounded-full bg-vermilion animate-pulse" />
-        <span>Vista previa interactiva: Haz clic en la portada para leer las págs. 11–13 gratis</span>
+        <span>Lee el Capítulo 1: «La batalla antes del golpe»</span>
       </button>
     </div>
   );

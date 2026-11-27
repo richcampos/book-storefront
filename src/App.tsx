@@ -97,7 +97,6 @@ export function App() {
       <ChapterReaderModal
         isOpen={isReaderOpen}
         onClose={() => setIsReaderOpen(false)}
-        onAddToCart={handleAddToCart}
       />
 
       <CartDrawer

@@ -23,6 +23,16 @@ export interface ChapterItem {
   isPreviewable?: boolean;
 }
 
+export interface ChapterExcerptPage {
+  pageNumber: number;
+  heading: string;
+  paragraphs: string[];
+  callout?: {
+    title: string;
+    body: string;
+  };
+}
+
 export interface BookPart {
   partNumber: string;
   title: string;
@@ -392,44 +402,109 @@ export const TABLE_OF_CONTENTS: BookPart[] = [
   },
 ];
 
-export const CHAPTER_ONE_EXCERPT = {
-  chapterNumber: 'REGLA 01',
-  title: 'El Mito de la Jornada de 10 Horas',
-  epigraph:
-    '«El mayor obstáculo para el trabajo significativo no es la pereza; es el agotador teatro de parecer siempre disponible.»',
+export const CHAPTER_ONE_EXCERPT: {
+  chapterNumber: string;
+  title: string;
+  epigraph: string;
+  pages: ChapterExcerptPage[];
+} = {
+  chapterNumber: 'CAPÍTULO 1 · AUTOGOBIERNO',
+  title: 'La batalla antes del golpe',
+  epigraph: '«Antes de dar un solo golpe físico, hay que ganar la batalla en la mente.»',
   pages: [
     {
-      pageNumber: 11,
-      heading: 'Los Fantasmas de Mánchester',
-      paragraphs: [
-        'A las 8:47 de la mañana de un martes lluvioso en Zúrich, observé cómo un arquitecto de software sénior llamado Marcus abría su portátil, daba un sorbo a su espresso y perdía toda su mañana en apenas cuatro minutos.',
-        'No ocurrió ninguna catástrofe. No hubo caída de servidores ni reunión de emergencia con la junta directiva. Marcus simplemente hizo lo que millones de profesionales ambiciosos hacen cada mañana: revisó tres canales de Slack, respondió dos "preguntas rápidas", aceptó una invitación de calendario y echó un vistazo a un boletín del sector.',
-        'Para las 8:51 AM, cuando por fin abrió el documento de arquitectura principal que se había prometido terminar esa semana, ya se había producido un cambio fisiológico sutil. Su variabilidad de la frecuencia cardíaca había descendido. Tres hilos de conversación inconclusos giraban silenciosamente en su corteza prefrontal dorsolateral como pestañas del navegador en segundo plano consumiendo memoria del sistema.',
-        'Marcus permaneció frente a su escritorio hasta las 6:45 de la tarde. Cuando le pregunté camino al tranvía cuánto había avanzado en la especificación de arquitectura, se frotó las sienes y me dedicó una sonrisa de cansado reconocimiento: «¿Sinceramente? Quizá cuarenta y cinco minutos de pensamiento real. El resto del día simplemente… se evaporó».',
-      ],
-    },
-    {
       pageNumber: 12,
-      heading: 'Por Qué tu Cerebro No Es un Telar Industrial',
+      heading: 'Cómo empezó todo',
       paragraphs: [
-        'Vivimos en la edad de oro de las herramientas cognitivas, pero seguimos programando nuestras mentes con una plantilla inventada para las fábricas textiles de vapor del siglo XIX. En un telar industrial, la producción es lineal: si una hora produce diez metros de algodón, diez horas producen cien metros.',
-        'El trabajo del conocimiento obedece a una física radicalmente distinta. El rendimiento cognitivo de alto impacto —ya sea depurar un sistema distribuido, redactar una estrategia, diseñar una interfaz o escribir un capítulo— es exponencial y frágil. Un único bloque ininterrumpido de noventa minutos de síntesis profunda produce sistemáticamente más valor transformador que ocho horas fragmentadas de retoques a media atención.',
-        'En el estudio de nuestro laboratorio con 4,200 profesionales del conocimiento de catorce industrias, registramos no cuánto tiempo pasaban frente a pantallas brillantes, sino en qué momento ocurrían realmente sus decisiones y creaciones de mayor impacto. Los resultados fueron sorprendentemente consistentes:',
+        'Recuerdo perfectamente aquella etapa de mi vida. Después de casi cuarenta años trabajando en la prevención y gestión de riesgos industriales, la jubilación me regaló algo que durante décadas había sido escaso: tiempo para observar, reflexionar y volver sobre muchas experiencias acumuladas dentro y fuera del campo de golf. Yo había empezado a jugar poco antes de la pandemia, y lo que comenzó como una actividad recreativa fue convirtiéndose poco a poco en una escuela de paciencia, humildad y autoconocimiento. Tras sobrevivir a los difíciles acontecimientos de 2020, muchas de mis prioridades cambiaron; empecé a valorar más profundamente la familia, la salud, la espiritualidad y la manera en que respondemos ante las dificultades, convirtiendo al golf en uno de los escenarios donde mejor podía observarme a mí mismo.',
+        'Durante años tomé clases, vi videos, leí libros, escuché consejos y acumulé apuntes, buscando como cualquier aficionado la fórmula que me permitiera jugar mejor y, sobre todo, romper la barrera de los 90 golpes. Sin embargo, cuanto más estudiaba, más evidente se hacía una paradoja: sabía muchas cosas, pero jugaba peor de lo que sabía. Llegué a comprender conceptos de swing, alineación, postura, trayectoria y selección de palos, pero cuando estaba frente a la bola intentaba recordarlo todo al mismo tiempo, y una mente que intenta hacerlo todo termina por no hacer nada bien.',
       ],
-      callout: {
-        title: 'HALLAZGO DE CAMPO #1: EL TECHO DE LAS 3.8 HORAS',
-        body: 'Entre el 10% de los profesionales con mayor rendimiento —fundadores, ingenieros principales, autores superventas e investigadores científicos—, la síntesis de alta concentración promedió apenas 3.8 horas al día. Más allá de ese umbral, la tasa de errores se duplicó y la originalidad creativa cayó un 64%.',
-      },
     },
     {
       pageNumber: 13,
-      heading: 'Las Dos Monedas del Trabajo Moderno',
+      heading: 'El día que entendí el problema',
       paragraphs: [
-        'Si los profesionales de élite solo dedican unas cuatro horas diarias al enfoque profundo, ¿por qué tantas personas brillantes y motivadas se sienten atrapadas en maratones de diez horas? Porque los entornos laborales modernos confunden dos modos de trabajo fundamentalmente incompatibles:',
-        '1. Disponibilidad Visible (Velocidad Superficial): Responder mensajes en noventa segundos, asistir a cada reunión opcional y mantener el punto verde siempre activo. Resulta cómodo a corto plazo porque transmite sensación de diligencia ante los demás.',
-        '2. Creación Compuesta (Cadencia Profunda): Desconectarse temporalmente para resolver problemas difíciles y ambiguos que no ofrecen dopamina inmediata, pero que definen el rumbo de tu carrera y la supervivencia de tu organización.',
-        'Esta es la verdad incómoda: nadie es ascendido, recordado ni realizado por haber tenido el tiempo de respuesta más rápido en Slack durante el tercer trimestre. Sin embargo, a menos que diseñes deliberadamente una frontera entre ambos modos, la Velocidad Superficial canibalizará la Creación Compuesta todos los días de tu vida.',
-        'En las próximas páginas no te pediremos que te levantes a las 4:30 de la mañana ni que tires tu teléfono. En su lugar, instalaremos un sistema operativo ligero, empezando mañana mismo con tu primer Bloque Piedra Angular de 90 minutos.',
+        'Hubo un momento en el que comencé a analizar mis rondas con más honestidad y, al revisar mis tarjetas, descubrí algo revelador: la mayoría de mis golpes malos no estaban provocados por una falta de conocimiento técnico. Sabía perfectamente lo que debía hacer, pero en el momento decisivo tomaba malas decisiones, me dejaba arrastrar por las emociones y permitía que el ego decidiera por mí.',
+        'Cuando fallaba una salida o dejaba corto un hierro, mi primera reacción era buscar el defecto mecánico ahí mismo, sobre el fairway: me corregía la postura, apretaba distinto el grip o intentaba recordar algún consejo que había visto días antes en un video.',
+        'Con el tiempo comprendí que el campo de golf es el peor lugar del mundo para tomar una clase de técnica. El área de práctica existe para experimentar, ajustar y repetir hasta que el cuerpo aprenda; el campo, en cambio, existe para jugar con el swing que trajiste ese día. Y esta trampa suele agravarse con algo muy común, especialmente cuando eres novato: que el caddie del campo pretenda convertirse en profesor para darte lecciones improvisadas y, peor aún, modificar tus movimientos en plena ronda.',
+      ],
+    },
+    {
+      pageNumber: 14,
+      heading: 'El campo no es el lugar para corregir el swing',
+      paragraphs: [
+        'Francamente, no sé si eso resulta más perjudicial que aquellos caddies que se ponen a practicar su propio swing con tus palos en lugar de atender la estrategia y la táctica con la que estás jugando.',
+        'Un buen caddie conoce perfectamente su papel: te aconseja en la etapa de medición y sigue con atención el vuelo de tu bola hasta confirmar exactamente dónde queda. En el trayecto va sopesando tu estado de ánimo y te motiva a mantenerte dentro del juego, reservando su punto de vista hasta el final de la ronda para decirte con calma qué aspectos te recomienda practicar —sin que esto le impida, por supuesto, orientarte si tú le pides expresamente un consejo sobre qué estás fallando al momento de ejecutar un tiro—.',
+        'Cuando intentas arreglar tu mecánica a mitad de la vuelta, ya sea por impulso propio o por consejos a destiempo, rompes la fluidez, pierdes el ritmo y terminas cargando la frustración durante varios hoyos más. Poco a poco acepté una verdad incómoda: mi principal adversario no era el campo, ni el viento, ni mis compañeros de juego; mi verdadero rival caminaba conmigo durante toda la ronda y era mi propia mente.',
+      ],
+    },
+    {
+      pageNumber: 15,
+      heading: 'El segundo error',
+      paragraphs: [
+        'En mi trayectoria en prevención y gestión de riesgos industriales aprendí una ley que rara vez falla: los incidentes graves casi nunca son producto de un único error aislado, sino de una cadena de decisiones apresuradas que se desencadena justo después del primer fallo. Cuando algo sale mal y el operario reacciona con pánico o prisa en lugar de seguir el protocolo, un contratiempo menor se convierte en una catástrofe.',
+        'En el golf ocurre exactamente lo mismo. Hay una trampa en la que he caído muchas veces y en la que veo caer a cientos de aficionados: cometer un mal golpe y, dominados por el orgullo, intentar borrarlo de inmediato con un tiro imposible. Durante mucho tiempo elegí siempre la emoción sobre la prudencia porque quería demostrarme que podía lograrlo, y casi siempre terminaba empeorando la situación. Fue así como entendí una verdad que transformó mi manera de jugar: el primer error rara vez destruye una tarjeta, pero el segundo sí. La verdadera catástrofe no suele ser una mala salida, sino la decisión emocional que tomamos inmediatamente después.',
+      ],
+    },
+    {
+      pageNumber: 16,
+      heading: 'Lo que el golf me enseñó sobre el carácter',
+      paragraphs: [
+        'A medida que fui acumulando rondas, empecé a notar que el golf actuaba como un espejo. Cuando era impaciente fuera del campo, también era impaciente dentro de él; cuando quería resultados inmediatos en la vida, también los buscaba en el golf. Cuando el orgullo me dominaba, aparecía el tiro heroico; cuando aceptaba con serenidad mis limitaciones, jugaba mejor.',
+        'Empecé a comprender que el golf revela aspectos de nuestro carácter que en la vida cotidiana solemos ocultar. Una ronda de cuatro horas ofrece innumerables oportunidades para observar cómo reaccionamos ante la frustración, la presión, la incertidumbre y el error, por lo que dejé de verlo únicamente como un deporte y comencé a considerarlo una herramienta de crecimiento personal.',
+      ],
+    },
+    {
+      pageNumber: 17,
+      heading: 'La regla más importante y el Método M.E.T.A.',
+      paragraphs: [
+        'De todas las lecciones que aprendí, hubo una que destacó sobre las demás: no podía controlar el resultado de cada golpe, pero sí podía controlar el proceso que seguía antes de ejecutarlo. Esa idea me llevó a desarrollar una rutina mental sencilla, capaz de devolverme al presente cada vez que el ego, la ansiedad o la frustración intentaban tomar el control. La llamé M.E.T.A.',
+        'M.E.T.A. significa: Medir. Elegir. Tirar. Aprender. Antes de cada golpe me obligo a recorrer estas cuatro etapas:',
+        '• Medir: analizo la situación real y no la que me gustaría tener.',
+        '• Elegir: selecciono la opción con mayor probabilidad de éxito.',
+        '• Tirar: me comprometo completamente con la decisión tomada.',
+        '• Aprender: acepto el resultado y extraigo una lección para el siguiente golpe.',
+        'Cuando sigo este proceso, mi mente permanece ordenada; cuando lo ignoro, aparece el caos, y he comprobado una y otra vez que el caos mental siempre termina reflejándose en la tarjeta.',
+        'La Primera Regla de Oro: Autogobierno (Silenciar el Ruido). La Primera Regla de Oro no trata sobre el swing, ni sobre la potencia, ni siquiera sobre el golf. Trata sobre la capacidad de gobernar nuestros pensamientos cuando estamos bajo presión, porque antes de cada golpe existe una decisión y antes de cada decisión existe un estado mental. Si logramos controlar ese estado mental, las probabilidades de éxito aumentan enormemente.',
+      ],
+    },
+    {
+      pageNumber: 18,
+      heading: 'Ganar la batalla en la mente',
+      paragraphs: [
+        'Romper los 90 golpes fue una meta importante para mí, no por vanidad, sino por lo que realmente representa: apenas uno de cada cuatro jugadores recreativos —alrededor del 25%— logra cruzar esa barrera de forma consistente. Alcanzar ese nivel no exige un swing perfecto ni golpes espectaculares, sino serenidad, disciplina y la humildad de tomar mejores decisiones bajo presión. Para mí, bajar de los 90 dejó de ser un simple número en la tarjeta y se convirtió en la prueba más honesta de que había aprendido a gobernar mi mente dentro del campo.',
+        'Antes de dar un solo golpe físico, hay que ganar la batalla en la mente. Me gusta comparar esa mentalidad retrospectiva y destructiva —la de flagelarse por un error del pasado— con tener a un jefe tóxico o a un caddie venenoso susurrándote al oído constantemente. Basta un mal golpe para que ese caddie tóxico tome el control y la mente permanezca atrapada en el error, repitiendo una y otra vez aquello que salió mal. Se vuelve una carga mental enorme para cualquiera, y después de unos minutos el rival ya no es el campo, sino la conversación que mantienes contigo mismo.',
+        'Por eso el primer paso innegociable es despedir a ese caddie tóxico. Y no se trata de pensamiento positivo ni de autoayuda superficial, sino de un mecanismo de pura supervivencia fisiológica. Cuando la mente se ancla en un error pasado, el cerebro lo interpreta como una amenaza real y actual, liberando cortisol y preparando al cuerpo para luchar o huir. En cuestión de segundos el ritmo cardíaco se acelera, los hombros se encogen de forma instintiva y los antebrazos se vuelven de piedra. Es biológicamente imposible ejecutar un movimiento fluido que exige tacto y precisión milimétrica cuando el cuerpo está rígido y en alerta.',
+      ],
+    },
+    {
+      pageNumber: 19,
+      heading: 'El filtro del autogobierno',
+      paragraphs: [
+        'Ahí es donde entra el verdadero filtro del autogobierno: la disciplina de detenerse a tiempo. Si en el instante previo al golpe aparece un solo destello de duda, un milisegundo de tensión o un recuerdo intrusivo del hoyo anterior, la regla tajante es activar la válvula de alivio: abortar el golpe y soltar la postura.',
+        'Dar un paso atrás cuando ya estás en posición, paralizando momentáneamente el juego mientras los demás te observan, requiere una disciplina espartana. En ese instante el ego se rebela al máximo; la mente te hace sentir que te estás rindiendo o demostrando debilidad ante tus compañeros. Sin embargo, de eso se trata exactamente: de subyugar al ego por completo para obligarte a vivir en modo previsión, anclado en el presente y en la tarea que tienes delante.',
+        'Si el cuerpo se tensa, el golpe ya ha fracasado en la mente antes de que el palo inicie su descenso hacia la bola; romper esa cadena deteniendo físicamente el cuerpo es la única manera real de reiniciar el sistema nervioso y volver a confiar en tu movimiento.',
+      ],
+    },
+    {
+      pageNumber: 20,
+      heading: 'El hoyo 4 y el yunque en la espalda',
+      paragraphs: [
+        'Recuerdo una tarde en la que el calor era insoportable y mi paciencia andaba particularmente escasa. Al llegar al hoyo 4, pegué un slice espantoso que envió mi bola directo hacia el enorme árbol que se levanta justo detrás del muro de protección en la salida de rojas y doradas, una zona de hierba alta y pendiente tan inclinada que hacía imposible cualquier recuperación.',
+        'Lo peor no fue perder aquella bola, sino lo que vino después: durante los siguientes tres hoyos, mi mente no dejó de repetir la escena mientras mi caddie tóxico interno me reprochaba sin tregua cómo había girado las manos y me tildaba de novato. Cargaba tanta tensión en los hombros que terminé fallando dos putts cortísimos, hasta que por fin me detuve, respiré profundo y decidí dejar ese error atrás. Solo en ese instante mis músculos cedieron y volví a conectar la bola con fluidez, confirmando que el problema nunca había sido mi swing, sino la pesada mochila de frustración que me empeñaba en cargar.',
+        '—¿Te diste cuenta de cómo cambió tu postura después del hoyo 7? —me preguntó Leonor mientras caminábamos hacia el coche.',
+        '—Totalmente. Iba caminando como si llevara un yunque en la espalda.',
+        '—Es que ese caddie tóxico que llevas dentro habla muy alto. Cuando por fin dejaste atrás el error del hoyo 4, volviste a jugar al golf. Antes de eso, solo estabas peleando contigo mismo.',
+        '—Tienes razón. La próxima vez, en el momento en que aparezca el recuerdo intrusivo, aborto el golpe y doy un paso atrás.',
+        '—Esa es la disciplina espartana de la que hablas. Mente en el presente, siempre.',
+        '—¡Ahoo! ¡Ahoo! ¡Ahoo! —solté de golpe, y los dos terminamos riéndonos del contraste entre tanta épica y nuestro bogey del día.',
+      ],
+    },
+    {
+      pageNumber: 21,
+      heading: 'La Primera Regla: Autogobierno',
+      paragraphs: [
+        'Esa tarde comprendí exactamente de qué trataba nuestra Primera Regla: Autogobierno. Su pilar filosófico es forjar el carácter, la paciencia y la paz interior, manteniendo la mente enfocada y forzando el olvido inmediato del error. Tácticamente, exige la disciplina inquebrantable de ejecutar el Ciclo M.E.T.A. en cada golpe, despedir al caddie tóxico y prohibirte a ti mismo hacer correcciones técnicas en medio del campo.',
       ],
     },
   ],
