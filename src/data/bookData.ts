@@ -63,13 +63,11 @@ export const BOOK_META = {
   hook: 'un sistema operativo práctico para recuperar tu atención, completar tu trabajo más importante en bloques de 90 minutos y terminar cada día a las 5:00 PM con cero residuo mental.',
   author: {
     name: 'Ismael Campos Rodríguez',
-    credentials: 'Ingeniero Químico (UNAM)',
+    credentials: 'Ingeniero Químico',
     shortBio:
-      'Más de 40 años liderando operaciones de Seguridad Industrial, Gerencia de Riesgos y Riesgos Globales para grandes corporativos y el sector energético en México.',
+      'Casi cuarenta años de experiencia en alta gerencia, evaluación de proyectos y prevención de riesgos industriales.',
     fullBio: [
-      'Ismael Campos Rodríguez es Ingeniero Químico egresado de la UNAM y cuenta con más de 40 años de trayectoria liderando operaciones de Seguridad Industrial, Gerencia de Riesgos y Riesgos Globales.',
-      'Ha desarrollado su experiencia acompañando a grandes corporativos y organizaciones del sector energético en México, integrando gestión estratégica, resiliencia y toma de decisiones en entornos de alta presión.',
-      'Es fundador de la firma de consultoría estratégica CaRIsma, desde la cual comparte la metodología M.E.T.A. y la estrategia del golf aplicado al liderazgo ejecutivo.',
+      'Ismael Campos Rodríguez es Ingeniero Químico y directivo jubilado, con casi cuarenta años de experiencia en alta gerencia, evaluación de proyectos y prevención de riesgos industriales. Hoy disfruta su retiro entre el golf recreativo, la escritura y colaboraciones eventuales como conferencista y consultor bajo el sello CaRIsma, compartiendo su visión sobre la toma de decisiones serenas, la longevidad activa y el crecimiento personal.',
     ],
     authorNote:
       '"La estrategia comienza por reconocer el terreno, anticipar el riesgo y ejecutar con claridad, incluso cuando el margen de error es mínimo."',
