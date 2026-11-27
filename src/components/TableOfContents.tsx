@@ -75,7 +75,7 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({ onOpenReader }
                     className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg border border-obsidian/20 bg-white text-sm font-bold text-obsidian hover:border-obsidian/40 transition-colors"
                   >
                     <BookOpen className="w-4 h-4" />
-                    Lee el Capítulo 1: La Batalla antes del golpe
+                    Lee el Capítulo 1: La batalla antes del golpe
                   </button>
                 </div>
               </div>
