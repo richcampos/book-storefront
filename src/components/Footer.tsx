@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Linkedin, Mail, Send } from 'lucide-react';
+import { Mail, MessageCircle, Send } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   const [email, setEmail] = useState('');
@@ -13,7 +13,7 @@ export const Footer: React.FC = () => {
     const body = encodeURIComponent(
       `Motivo de contacto: ${interest}\nCorreo de contacto: ${email}`
     );
-    window.location.href = `mailto:icamposr@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:contacto@carisma.com.mx?subject=${subject}&body=${body}`;
   };
 
   return (
@@ -28,26 +28,25 @@ export const Footer: React.FC = () => {
               Hablemos de estrategias que generen resultados
             </h2>
             <p className="text-base text-white/65 leading-relaxed">
-              Contacta a Ismael Campos Rodríguez para compras, conferencias,
-              talleres o consultoría estratégica con CaRIsma.
+              Pedidos, Pro-Shops, torneos y conferencias.
             </p>
 
             <div className="flex flex-col sm:flex-row lg:flex-col gap-3 text-sm">
               <a
-                href="mailto:icamposr@gmail.com"
+                href="mailto:contacto@carisma.com.mx"
                 className="inline-flex items-center gap-2 text-white/80 hover:text-white transition-colors"
               >
                 <Mail className="w-4 h-4 text-vermilion" />
-                icamposr@gmail.com
+                contacto@carisma.com.mx
               </a>
               <a
-                href="https://www.linkedin.com/"
+                href="https://wa.me/525647718542"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 text-white/80 hover:text-white transition-colors"
               >
-                <Linkedin className="w-4 h-4 text-vermilion" />
-                Perfil de LinkedIn
+                <MessageCircle className="w-4 h-4 text-vermilion" />
+                +52 56 4771 8542
               </a>
             </div>
           </div>
@@ -101,7 +100,10 @@ export const Footer: React.FC = () => {
           <span className="font-display font-extrabold text-white tracking-tight">
             CaRIsma
           </span>
-          <span>© {new Date().getFullYear()} CaRIsma. Todos los derechos reservados.</span>
+          <div className="text-center sm:text-right space-y-1">
+            <p>Una publicación de CaRIsma. Derechos de Autor en trámite ante INDAUTOR.</p>
+            <p>El Método M.E.T.A. es una marca en trámite de registro ante el IMPI (Clase 41).</p>
+          </div>
         </div>
       </div>
     </footer>
