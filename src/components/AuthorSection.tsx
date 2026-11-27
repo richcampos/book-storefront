@@ -41,7 +41,7 @@ export const AuthorSection: React.FC = () => {
                   <h3 className="mt-32 font-display font-extrabold text-2xl text-white">
                     {author.name}
                   </h3>
-                  <p className="text-xs font-medium text-vermilion mt-1">
+                  <p className="text-xs font-medium mt-1 text-white">
                     {author.credentials}
                   </p>
                 </div>
