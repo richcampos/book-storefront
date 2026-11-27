@@ -10,12 +10,12 @@ export default {
         alabaster: '#FAF8F5',
         obsidian: '#111315',
         vermilion: {
-          DEFAULT: '#FF4F17',
-          hover: '#E03E0B',
-          light: '#FFF1EC',
+          DEFAULT: '#142E19',
+          hover: '#0F2413',
+          light: '#EDF3EE',
         },
         amber: {
-          gold: '#F59E0B',
+          gold: '#8A6D28',
         },
       },
       fontFamily: {
