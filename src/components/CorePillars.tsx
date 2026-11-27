@@ -1,5 +1,5 @@
 import React from 'react';
-import { Presentation, BriefcaseBusiness, Flag, ArrowRight } from 'lucide-react';
+import { Presentation, BriefcaseBusiness, Flag, Download, Trophy, ArrowRight } from 'lucide-react';
 
 export const CorePillars: React.FC = () => {
   const services = [
@@ -8,26 +8,36 @@ export const CorePillars: React.FC = () => {
       format: '60–90 min',
       title: 'Conferencia Magistral',
       subtitle: 'La Estrategia del Bogey Inteligente en los Negocios',
-      audience: 'Convenciones y comités directivos',
+      audience:
+        'Para convenciones anuales, comités directivos y foros de liderazgo. Cómo la Segunda Derivada, el Autogobierno y la Regla 7 de 10 evitan hoyos explosivos bajo incertidumbre.',
       number: '01',
     },
     {
       icon: BriefcaseBusiness,
-      format: '4–8 horas',
+      format: '4 u 8 h · Presencial',
       title: 'Taller Ejecutivo',
       subtitle: 'El Método M.E.T.A. aplicado a la Ejecución Directiva',
       audience:
-        'Ejercicios prácticos de diagnóstico operativo para mandos medios y gerencias',
+        'Para equipos gerenciales y líderes de proyecto. Diagnóstico en vivo de cuellos de botella, estrategias de Lay-up y protocolos de Recovery. Incluye ejemplar de 5 Reglas de Oro de Campos y guía táctica para cada participante.',
       number: '02',
     },
     {
       icon: Flag,
-      format: 'Jornada vivencial',
+      format: 'Jornada completa',
       title: 'Experiencia en Campo',
       subtitle: 'Liderazgo y Gestión de Riesgos en el Green',
       audience:
-        'Clínica o outing de golf aplicada a la estrategia corporativa',
+        'Clínica y torneo corporativo en formato foursomes (A Go-Go) para consejos, comités directivos y clientes VIP. Incluye sesión de cierre en el Hoyo 19, libro dedicado y Tarjeta Scoring M.E.T.A.',
       number: '03',
+    },
+    {
+      icon: Trophy,
+      format: '45–60 min',
+      title: 'Charla y Clínica para Clubes y Torneos',
+      subtitle: 'Cómo romper la barrera de los 90 golpes sin cambiar tu swing',
+      audience:
+        'Ideal para comidas de premiación, inauguraciones de torneo o clínicas de socios, con opción de paquete de ejemplares firmados para el kit de bienvenida.',
+      number: '04',
     },
   ];
 
@@ -36,18 +46,26 @@ export const CorePillars: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto text-center space-y-4">
           <span className="inline-block text-xs font-extrabold uppercase tracking-[0.2em] text-vermilion bg-vermilion-light px-3 py-1 rounded-full">
-            FORMACIÓN Y CONSULTORÍA B2B
+            Conferencias, Talleres y Consultoría CaRIsma
           </span>
           <h2 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-obsidian tracking-tight">
-            Estrategia corporativa aplicada bajo presión
+            Del Green a la Alta Dirección: Ejecución, Riesgo y Resiliencia
           </h2>
           <p className="text-base sm:text-lg text-obsidian/70 leading-relaxed">
-            Experiencias diseñadas para convertir la disciplina del golf estratégico
-            en mejores decisiones, liderazgo resiliente y ejecución empresarial.
+            Traducimos las leyes inquebrantables de la prevención de riesgos industriales y el golf estratégico
+            en herramientas directivas de alto impacto para tu organización o club.
           </p>
+          <a
+            href="./brochure-conferencias-talleres.pdf"
+            download
+            className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg bg-vermilion text-white text-sm sm:text-base font-bold hover:bg-vermilion-hover transition-colors shadow-sm"
+          >
+            <Download className="w-4 h-4" />
+            Descargar Brochure de Conferencias y Talleres (PDF)
+          </a>
         </div>
 
-        <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
           {services.map((service) => {
             const Icon = service.icon;
             return (
