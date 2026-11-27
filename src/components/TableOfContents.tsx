@@ -23,7 +23,7 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({ onOpenReader }
             <div className="grid sm:grid-cols-[180px_1fr] gap-6 items-center">
               <div className="aspect-[3/4] rounded-xl overflow-hidden bg-obsidian shadow-lg border border-obsidian/10">
                 <img
-                  src="./book-cover.jpg"
+                  src="./IMG_0278.jpeg"
                   alt="Portada de Las 5 Reglas de Oro de Campos"
                   className="w-full h-full object-cover"
                 />

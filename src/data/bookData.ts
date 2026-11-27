@@ -72,10 +72,10 @@ export const BOOK_META = {
     authorNote:
       '"La estrategia comienza por reconocer el terreno, anticipar el riesgo y ejecutar con claridad, incluso cuando el margen de error es mínimo."',
     stats: [
-      { value: '40+', label: 'Años de experiencia' },
-      { value: 'UNAM', label: 'Ingeniería Química' },
-      { value: 'México', label: 'Sector energético y corporativo' },
-      { value: 'CaRIsma', label: 'Consultoría estratégica' },
+      { value: 'Casi 40', label: 'Años de experiencia' },
+      { value: 'Químico', label: 'Ingeniería' },
+      { value: 'Golf', label: 'Retiro activo' },
+      { value: 'CaRIsma', label: 'Conferencias y consultoría' },
     ],
   },
 };
