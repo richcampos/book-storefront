@@ -38,18 +38,6 @@ export const Book3DShowcase: React.FC<Book3DShowcaseProps> = ({ onOpenReader }) 
           <div className="absolute top-0 bottom-0 left-5 w-[1.5px] bg-white/20 z-20 pointer-events-none" />
 
           {/* Top Title & Editorial Header */}
-          <div className="relative z-10 pl-2">
-            <div className="mt-3">
-              <h2 className="font-display font-extrabold text-3xl sm:text-4xl tracking-tight leading-[0.95] text-white uppercase drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)]">
-                5 reglas de
-                <br />
-                <span className="text-amber-300">oro de Campos</span>
-              </h2>
-              <p className="font-serif italic text-sm sm:text-base text-white/95 mt-1.5 leading-snug drop-shadow-[0_1px_6px_rgba(0,0,0,0.8)]">
-                El método M.E.T.A. para jugar al golf y tomar mejores decisiones.
-              </p>
-            </div>
-          </div>
 
           {/* Author Footer */}
           <div className="relative z-10 pl-2 pt-3 border-t border-white/25 flex items-end justify-between">
