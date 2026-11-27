@@ -19,7 +19,7 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({ onOpenReader }
         </div>
 
         <div className="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
-          <article className="rounded-3xl border border-obsidian/10 bg-alabaster p-6 sm:p-8 shadow-card">
+          <article id="las-5-reglas" className="rounded-3xl border border-obsidian/10 bg-alabaster p-6 sm:p-8 shadow-card scroll-mt-24">
             <div className="grid sm:grid-cols-[180px_1fr] gap-6 items-center">
               <div className="aspect-[3/4] rounded-xl overflow-hidden bg-obsidian shadow-lg border border-obsidian/10">
                 <img

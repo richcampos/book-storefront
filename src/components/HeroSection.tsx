@@ -27,23 +27,23 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               </h1>
               <p className="text-base sm:text-lg text-obsidian/75 leading-relaxed max-w-2xl">
                 Liderazgo, resiliencia y toma de decisiones cuando el margen de
-                error es mínimo. Descubre la metodología aplicada en la alta
-                gerencia y el golf estratégico.
+                error es mínimo. Descubre el Método M.E.T.A. aplicado a la alta
+                gerencia y al golf estratégico.
               </p>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-3 pt-2">
               <a
-                href="#inside"
+                href="#las-5-reglas"
                 className="inline-flex items-center justify-center px-6 py-3.5 rounded-lg text-sm sm:text-base font-bold text-white bg-vermilion hover:bg-vermilion-hover transition-colors shadow-sm"
               >
-                Conocer los Libros
+                Conocer 5 Reglas de Oro
               </a>
               <a
                 href="#services"
                 className="inline-flex items-center justify-center px-6 py-3.5 rounded-lg text-sm sm:text-base font-bold text-obsidian bg-white border border-obsidian/20 hover:border-obsidian/40 transition-colors shadow-sm"
               >
-                Servicios para Empresas
+                Servicios y Clínicas
               </a>
             </div>
 

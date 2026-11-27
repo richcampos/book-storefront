@@ -38,7 +38,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               Los Libros
             </a>
             <a href="#services" className="hover:text-vermilion transition-colors">
-              Servicios para Empresas
+              Servicios y Clínicas
             </a>
             <a href="#author" className="hover:text-vermilion transition-colors">
               El Autor
@@ -51,10 +51,10 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* Actions */}
           <div className="flex items-center gap-2.5 sm:gap-3">
             <a
-              href="#editions"
+              href="#las-5-reglas"
               className="inline-flex items-center px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-white bg-vermilion hover:bg-vermilion-hover transition-all shadow-sm"
             >
-              Comprar Libro
+              Preventa · 18 dic
             </a>
 
             {/* <button
