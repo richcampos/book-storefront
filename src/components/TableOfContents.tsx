@@ -1,5 +1,5 @@
 import React from 'react';
-import { BookOpen, Download, MoveRight } from 'lucide-react';
+import { ArrowUpRight, BookOpen, CalendarDays, Mail, MessageCircle } from 'lucide-react';
 
 interface TableOfContentsProps {
   onOpenReader: () => void;
@@ -18,91 +18,101 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({ onOpenReader }
           </p>
         </div>
 
-        <div className="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
-          <article id="las-5-reglas" className="rounded-3xl border border-obsidian/10 bg-alabaster p-6 sm:p-8 shadow-card scroll-mt-24">
-            <div className="grid sm:grid-cols-[180px_1fr] gap-6 items-center">
-              <div className="aspect-[3/4] rounded-xl overflow-hidden bg-obsidian shadow-lg border border-obsidian/10">
-                <img
-                  src="./IMG_0278.jpeg"
-                  alt="Portada de Las 5 Reglas de Oro de Campos"
-                  className="w-full h-full object-cover"
-                />
+        <div className="mt-12 space-y-6">
+          <article id="las-5-reglas" className="scroll-mt-24 rounded-3xl border-2 border-vermilion/20 bg-alabaster p-6 sm:p-8 lg:p-10 shadow-card">
+            <div className="grid lg:grid-cols-[minmax(220px,0.8fr)_2fr] gap-8 lg:gap-10 items-start">
+              <div className="mx-auto w-full max-w-[300px] lg:max-w-none">
+                <div className="aspect-[3/4] rounded-2xl overflow-hidden bg-obsidian shadow-xl border border-obsidian/10">
+                  <img
+                    src="./IMG_0278.jpeg"
+                    alt="Portada de 5 Reglas de Oro de Campos"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
               </div>
-              <div className="space-y-4">
-                <span className="text-xs font-mono font-bold uppercase tracking-[0.18em] text-vermilion">
-                  Método M.E.T.A.
+              <div className="space-y-5">
+                <span className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-[0.16em] text-vermilion bg-vermilion-light px-3 py-2 rounded-full">
+                  <CalendarDays className="w-4 h-4" />
+                  Disponible a partir del 18 de diciembre
                 </span>
-                <h3 className="font-display font-extrabold text-2xl sm:text-3xl leading-tight text-obsidian">
-                  Las 5 Reglas de Oro de Campos
-                </h3>
-                <p className="text-sm sm:text-base text-obsidian/70 leading-relaxed">
-                  Manual táctico para golfistas amateur sobre gestión de campo,
-                  control emocional y toma de decisiones mediante Medir, Elegir,
-                  Tirar y Aprender.
+                <div>
+                  <h3 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-obsidian">
+                    5 Reglas de Oro de Campos
+                  </h3>
+                  <p className="mt-2 text-lg font-semibold text-obsidian/75">
+                    El Método M.E.T.A. para jugar mejor golf y tomar mejores decisiones
+                  </p>
+                </div>
+                <p className="text-sm sm:text-base text-obsidian/75 leading-relaxed">
+                  Apenas uno de cada cuatro golfistas recreativos logra romper la barrera de los 90 golpes de forma consistente. En esta guía práctica de bolsillo (5&quot; × 8&quot;, 91 páginas, diseñada para llevar en la bolsa de golf), aprenderás a aplicar el Ciclo M.E.T.A. (Medir, Elegir, Tirar, Aprender) y las 5 Reglas de Oro (Autogobierno, Recovery, Lay-up, Approach y Putting) para dominar el Bogey Inteligente (+1 por hoyo), eliminar los triples bogeys y disfrutar cada ronda con serenidad.
                 </p>
+                <p className="text-sm sm:text-base text-obsidian/75 leading-relaxed">
+                  <strong className="text-obsidian">Incluye:</strong> 6 diagramas tácticos, Tabla de Registro de Distancias, Bitácora de Ronda y acceso por Código QR a la Bóveda Digital.
+                </p>
+                <div className="rounded-2xl bg-white/80 border border-obsidian/10 p-4 sm:p-5">
+                  <h4 className="font-display font-bold text-obsidian">Ediciones disponibles desde el 18 de diciembre:</h4>
+                  <ul className="mt-3 grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm text-obsidian/75">
+                    <li><strong className="text-obsidian">Tapa blanda (Amazon KDP):</strong> $16.99 USD (~$340 MXN)</li>
+                    <li><strong className="text-obsidian">Kindle eBook:</strong> $6.99 USD (~$140 MXN)</li>
+                    <li><strong className="text-obsidian">Ejemplar físico directo / firmado:</strong> $350–$390 MXN</li>
+                    <li><strong className="text-obsidian">Lotes para Torneos (50+ copias) y Pro-Shops:</strong> Precio especial B2B</li>
+                  </ul>
+                </div>
                 <div className="flex flex-col sm:flex-row gap-3">
+                  <a
+                    href="https://wa.me/525647718542"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg bg-vermilion text-white text-sm font-bold hover:bg-vermilion-hover transition-colors"
+                  >
+                    <MessageCircle className="w-4 h-4" />
+                    Reservar ejemplar / Pedidos por WhatsApp
+                    <ArrowUpRight className="w-4 h-4" />
+                  </a>
                   <button
                     type="button"
                     onClick={onOpenReader}
-                    className="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-vermilion text-white text-sm font-bold hover:bg-vermilion-hover transition-colors"
+                    className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg border border-obsidian/20 bg-white text-sm font-bold text-obsidian hover:border-obsidian/40 transition-colors"
                   >
                     <BookOpen className="w-4 h-4" />
                     Ver el método M.E.T.A.
                   </button>
-                  <a
-                    href="#editions"
-                    className="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg border border-obsidian/20 bg-white text-sm font-bold text-obsidian hover:border-obsidian/40 transition-colors"
-                  >
-                    Comprar
-                    <MoveRight className="w-4 h-4" />
-                  </a>
                 </div>
               </div>
             </div>
           </article>
 
-          <article className="rounded-3xl border border-obsidian/10 bg-obsidian p-6 sm:p-8 shadow-card text-white">
-            <div className="grid sm:grid-cols-[180px_1fr] gap-6 items-center">
-              <div className="aspect-[3/4] rounded-xl overflow-hidden bg-gradient-to-br from-vermilion via-[#8f2f20] to-[#17191c] border border-white/15 shadow-lg flex flex-col justify-between p-5">
-                <span className="text-[10px] font-mono uppercase tracking-[0.2em] text-white/70">
-                  Campos • Estrategia
+          <article className="rounded-2xl border border-obsidian/10 bg-obsidian text-white p-5 sm:p-7 lg:ml-auto lg:w-4/5">
+            <div className="flex flex-col md:flex-row md:items-start gap-5 md:gap-8">
+              <div className="shrink-0">
+                <span className="inline-flex text-[11px] font-mono font-bold uppercase tracking-[0.14em] text-amber-gold bg-white/10 px-3 py-2 rounded-full">
+                  Próximamente · 2027
                 </span>
-                <div className="space-y-3">
-                  <span className="block w-12 h-1 bg-amber-gold rounded-full" />
-                  <h4 className="font-display font-extrabold text-2xl leading-tight">
-                    La Segunda Derivada
-                  </h4>
-                  <p className="text-xs text-white/70 leading-relaxed">
-                    Liderazgo, resiliencia y estrategia
-                  </p>
-                </div>
               </div>
-              <div className="space-y-4">
-                <span className="text-xs font-mono font-bold uppercase tracking-[0.18em] text-amber-gold">
-                  Liderazgo estratégico
-                </span>
+              <div className="min-w-0 space-y-3">
                 <h3 className="font-display font-extrabold text-2xl sm:text-3xl leading-tight">
                   La Segunda Derivada
                 </h3>
-                <p className="text-sm sm:text-base text-white/70 leading-relaxed">
-                  Liderazgo, resiliencia y la estrategia del Bogey Inteligente.
-                  Anticipa tendencias y gestiona crisis en los negocios con una
-                  mentalidad de golfista estratégico.
+                <p className="font-semibold text-white/80">
+                  Liderazgo, gestión de riesgos y decisiones bajo presión
                 </p>
-                <div className="flex flex-col sm:flex-row gap-3">
-                  <button
-                    type="button"
-                    onClick={onOpenReader}
+                <p className="text-sm sm:text-base text-white/70 leading-relaxed">
+                  Los grandes desastres corporativos rara vez nacen del primer error, sino de la decisión emocional inmediata que se toma para intentar compensarlo. Basado en casi cuarenta años de trayectoria en alta dirección y prevención de riesgos industriales, este libro traduce el principio del Bogey Inteligente y el Método M.E.T.A. a la sala de juntas: cómo evaluar la consecuencia de las consecuencias y blindar los resultados cuando el margen de error es mínimo.
+                </p>
+                <div className="flex flex-col sm:flex-row sm:items-center gap-3 pt-1">
+                  <a
+                    href="mailto:camposrismael@gmail.com?subject=Lista%20de%20espera%20-%20La%20Segunda%20Derivada"
                     className="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-white text-obsidian text-sm font-bold hover:bg-alabaster transition-colors"
                   >
-                    <Download className="w-4 h-4" />
-                    Descargar muestra
-                  </button>
+                    <Mail className="w-4 h-4" />
+                    Unirme a la lista de espera
+                  </a>
                   <a
-                    href="#author"
-                    className="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg border border-white/25 text-white text-sm font-bold hover:border-white/50 transition-colors"
+                    href="#services"
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-white/75 hover:text-white transition-colors"
                   >
-                    Comprar
+                    ¿Quieres llevar esta metodología a tu empresa hoy? Conoce la Conferencia Magistral
+                    <ArrowUpRight className="w-4 h-4 shrink-0" />
                   </a>
                 </div>
               </div>
