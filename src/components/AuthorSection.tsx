@@ -46,10 +46,11 @@ export const AuthorSection: React.FC = () => {
                   </p>
                 </div>
 
-                <div className="bg-white/5 border border-white/10 rounded-xl p-3.5 text-xs text-white/80 leading-relaxed">
-                  {author.shortBio}
-                </div>
               </div>
+
+              <p className="mt-4 bg-white/5 border border-white/10 rounded-xl p-4 text-sm sm:text-base text-white/80 leading-relaxed break-words">
+                {author.shortBio}
+              </p>
 
               {/* 4 Quick Stats */}
               <div className="mt-6 grid grid-cols-2 gap-3">
