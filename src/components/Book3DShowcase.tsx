@@ -22,16 +22,13 @@ export const Book3DShowcase: React.FC<Book3DShowcaseProps> = ({ onOpenReader }) 
         aria-label="Leer vista previa del Capítulo 1 de Cadencia Profunda"
         className="perspective-1200 cursor-pointer group relative my-2"
       >
-        <div className="relative w-[280px] sm:w-[330px] h-[410px] sm:h-[470px] book-tilt rounded-r-xl rounded-l-[4px] bg-[#141619] text-alabaster border border-obsidian/20 flex flex-col justify-between p-6 sm:p-7 overflow-hidden">
+        <div className="relative w-[280px] sm:w-[330px] h-[410px] sm:h-[470px] book-tilt shadow-book rounded-r-xl rounded-l-[4px] bg-[#141619] text-alabaster border border-obsidian/20 flex flex-col justify-between p-6 sm:p-7 overflow-hidden">
           {/* Full-Bleed Uploaded Artwork Background */}
           <img
             src="IMG_0278.jpeg"
             alt="Portada de Cadencia Profunda"
             className="absolute inset-0 w-full h-full object-cover object-center z-0 transition-transform duration-700 group-hover:scale-[1.03]"
           />
-
-          {/* Top & Bottom Editorial Readability Gradients (keeps center artwork clear) */}
-          <div className="absolute inset-0 bg-gradient-to-b from-obsidian/75 via-transparent to-obsidian/85 z-[5] pointer-events-none" />
 
           {/* Left Spine Highlight & Crease */}
           <div className="absolute top-0 bottom-0 left-0 w-6 bg-gradient-to-r from-white/25 via-black/45 to-transparent z-20 pointer-events-none" />
