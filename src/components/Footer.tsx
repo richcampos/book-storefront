@@ -21,7 +21,7 @@ export const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           <div className="lg:col-span-5 space-y-5">
-            <span className="inline-block text-xs font-mono font-bold uppercase tracking-[0.18em] text-vermilion">
+            <span className="inline-block text-xs font-mono font-bold uppercase tracking-[0.18em] text-amber-gold">
               Contacto directo
             </span>
             <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-white leading-tight">
