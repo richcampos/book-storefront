@@ -22,7 +22,7 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({ onOpenReader }
           <article id="las-5-reglas" className="scroll-mt-24 rounded-3xl border-2 border-vermilion/20 bg-alabaster p-6 sm:p-8 lg:p-10 shadow-card">
             <div className="grid lg:grid-cols-[minmax(220px,0.8fr)_2fr] gap-8 lg:gap-10 items-start">
               <div className="mx-auto w-full max-w-[300px] lg:max-w-none">
-                <div className="aspect-[3/4] rounded-2xl overflow-hidden bg-obsidian shadow-xl border border-obsidian/10">
+                <div className="aspect-[2/3] rounded-2xl overflow-hidden bg-obsidian shadow-xl border border-obsidian/10">
                   <img
                     src="./IMG_0278.jpeg"
                     alt="Portada de 5 Reglas de Oro de Campos"
