@@ -84,7 +84,7 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({ onOpenReader }
             </div>
           </article>
 
-          <article className="rounded-2xl border border-obsidian/10 bg-obsidian text-white p-5 sm:p-7 lg:ml-auto lg:w-4/5">
+          <article className="rounded-2xl border border-obsidian/10 bg-obsidian text-white p-5 sm:p-7 lg:mx-auto lg:w-4/5">
             <div className="flex flex-col md:flex-row md:items-start gap-5 md:gap-8">
               <div className="shrink-0">
                 <span className="inline-flex text-[11px] font-mono font-bold uppercase tracking-[0.14em] text-amber-gold bg-white/10 px-3 py-2 rounded-full">
