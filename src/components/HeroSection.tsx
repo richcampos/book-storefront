@@ -30,6 +30,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 error es mínimo. Descubre la metodología aplicada en la alta
                 gerencia y el golf estratégico.
               </p>
+              <p className="text-sm sm:text-base font-semibold text-obsidian bg-white border-l-4 border-vermilion rounded-r-lg px-4 py-3 shadow-sm">
+                Disponible el 18 de diciembre de 2026 en Amazon (Kindle y Tapa
+                blanda) y desde enero de 2027 en edición física local
+              </p>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-3 pt-2">
