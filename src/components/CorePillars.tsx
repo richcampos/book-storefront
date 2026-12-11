@@ -1,11 +1,11 @@
 import React from 'react';
-import { Presentation, BriefcaseBusiness, Flag, Download, Trophy, ArrowRight } from 'lucide-react';
+import { Presentation, BriefcaseBusiness, Flag, Download, ArrowRight } from 'lucide-react';
 
 export const CorePillars: React.FC = () => {
   const services = [
     {
       icon: Presentation,
-      format: '60–90 min',
+      format: '60 a 90 min',
       title: 'Conferencia Magistral',
       subtitle: 'La Estrategia del Bogey Inteligente en los Negocios',
       audience:
@@ -14,7 +14,7 @@ export const CorePillars: React.FC = () => {
     },
     {
       icon: BriefcaseBusiness,
-      format: '4 u 8 h · Presencial',
+      format: '4 u 8 horas',
       title: 'Taller Ejecutivo',
       subtitle: 'El Método M.E.T.A. aplicado a la Ejecución Directiva',
       audience:
@@ -27,17 +27,8 @@ export const CorePillars: React.FC = () => {
       title: 'Experiencia en Campo',
       subtitle: 'Liderazgo y Gestión de Riesgos en el Green',
       audience:
-        'Clínica y torneo corporativo en formato foursomes (A Go-Go) para consejos, comités directivos y clientes VIP. Incluye sesión de cierre en el Hoyo 19, libro dedicado y Tarjeta Scoring M.E.T.A.',
+        'Jornada vivencial para desarrollar liderazgo y gestión de riesgos en el campo, abierta a golfistas y a personas sin experiencia previa.',
       number: '03',
-    },
-    {
-      icon: Trophy,
-      format: '45–60 min',
-      title: 'Charla y Clínica para Clubes y Torneos',
-      subtitle: 'Cómo romper la barrera de los 90 golpes sin cambiar tu swing',
-      audience:
-        'Ideal para comidas de premiación, inauguraciones de torneo o clínicas de socios, con opción de paquete de ejemplares firmados para el kit de bienvenida.',
-      number: '04',
     },
   ];
 
@@ -53,7 +44,11 @@ export const CorePillars: React.FC = () => {
           </h2>
           <p className="text-base sm:text-lg text-obsidian/70 leading-relaxed">
             Traducimos las leyes inquebrantables de la prevención de riesgos industriales y el golf estratégico
-            en herramientas directivas de alto impacto para tu organización o club.
+            en herramientas directivas de alto impacto para tu organización.
+          </p>
+          <p className="inline-block rounded-xl border border-vermilion/20 bg-white px-5 py-3 text-sm sm:text-base font-semibold text-obsidian shadow-sm">
+            Todos los programas son aptos para golfistas y público no golfista;
+            no necesitas equipo propio.
           </p>
           <a
             href="./brochure-conferencias-talleres.pdf"
@@ -65,7 +60,7 @@ export const CorePillars: React.FC = () => {
           </a>
         </div>
 
-        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {services.map((service) => {
             const Icon = service.icon;
             return (

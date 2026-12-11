@@ -28,7 +28,7 @@ export const Footer: React.FC = () => {
               Hablemos de estrategias que generen resultados
             </h2>
             <p className="text-base text-white/65 leading-relaxed">
-              Pedidos, Pro-Shops, torneos y conferencias.
+              Compras de libros, conferencias y programas ejecutivos.
             </p>
 
             <div className="flex flex-col sm:flex-row lg:flex-col gap-3 text-sm">
