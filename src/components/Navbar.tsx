@@ -38,7 +38,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               Los Libros
             </a>
             <a href="#services" className="hover:text-vermilion transition-colors">
-              Servicios y Clínicas
+              Conferencias y Talleres
             </a>
             <a href="#author" className="hover:text-vermilion transition-colors">
               El Autor

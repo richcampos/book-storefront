@@ -75,9 +75,9 @@ export const BOOK_META = {
     name: 'Ismael Campos Rodríguez',
     credentials: 'Ingeniero Químico',
     shortBio:
-      'Casi cuarenta años de experiencia en alta gerencia, evaluación de proyectos y prevención de riesgos industriales.',
+      'Ingeniero Químico y directivo jubilado, con casi cuarenta años de trayectoria en alta gerencia, evaluación de proyectos y prevención de riesgos industriales.',
     fullBio: [
-      'Ismael Campos Rodríguez es Ingeniero Químico y directivo jubilado, con casi cuarenta años de experiencia en alta gerencia, evaluación de proyectos y prevención de riesgos industriales. Hoy disfruta su retiro entre el golf recreativo, la escritura y colaboraciones eventuales como conferencista y consultor bajo el sello CaRIsma, compartiendo su visión sobre la toma de decisiones serenas, la longevidad activa y el crecimiento personal.',
+      'Ismael Campos Rodríguez es Ingeniero Químico y directivo jubilado, con casi cuarenta años de trayectoria en la alta gerencia, la evaluación de proyectos y la prevención de riesgos industriales. Hoy disfruta su retiro entre el golf recreativo, la escritura y colaboraciones eventuales como conferencista y consultor bajo el sello CaRIsma.',
     ],
     authorNote:
       '"La estrategia comienza por reconocer el terreno, anticipar el riesgo y ejecutar con claridad, incluso cuando el margen de error es mínimo."',
@@ -417,7 +417,7 @@ export const CHAPTER_ONE_EXCERPT: {
       heading: 'Cómo empezó todo',
       paragraphs: [
         'Recuerdo perfectamente aquella etapa de mi vida. Después de casi cuarenta años trabajando en la prevención y gestión de riesgos industriales, la jubilación me regaló algo que durante décadas había sido escaso: tiempo para observar, reflexionar y volver sobre muchas experiencias acumuladas dentro y fuera del campo de golf. Yo había empezado a jugar poco antes de la pandemia, y lo que comenzó como una actividad recreativa fue convirtiéndose poco a poco en una escuela de paciencia, humildad y autoconocimiento. Tras sobrevivir a los difíciles acontecimientos de 2020, muchas de mis prioridades cambiaron; empecé a valorar más profundamente la familia, la salud, la espiritualidad y la manera en que respondemos ante las dificultades, convirtiendo al golf en uno de los escenarios donde mejor podía observarme a mí mismo.',
-        'Durante años tomé clases, vi videos, leí libros, escuché consejos y acumulé apuntes, buscando como cualquier aficionado la fórmula que me permitiera jugar mejor y, sobre todo, romper la barrera de los 90 golpes. Sin embargo, cuanto más estudiaba, más evidente se hacía una paradoja: sabía muchas cosas, pero jugaba peor de lo que sabía. Llegué a comprender conceptos de swing, alineación, postura, trayectoria y selección de palos, pero cuando estaba frente a la bola intentaba recordarlo todo al mismo tiempo, y una mente que intenta hacerlo todo termina por no hacer nada bien.',
+        'Durante años tomé clases, vi videos, leí libros, escuché consejos y acumulé apuntes, buscando como cualquier aficionado la fórmula que me permitiera jugar mejor y mantener la calma durante toda la ronda. Sin embargo, cuanto más estudiaba, más evidente se hacía una paradoja: sabía muchas cosas, pero jugaba peor de lo que sabía. Llegué a comprender conceptos de swing, alineación, postura, trayectoria y selección de palos, pero cuando estaba frente a la bola intentaba recordarlo todo al mismo tiempo, y una mente que intenta hacerlo todo termina por no hacer nada bien.',
       ],
     },
     {

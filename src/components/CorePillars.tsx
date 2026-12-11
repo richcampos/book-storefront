@@ -9,7 +9,7 @@ export const CorePillars: React.FC = () => {
       title: 'Conferencia Magistral',
       subtitle: 'La Estrategia del Bogey Inteligente en los Negocios',
       audience:
-        'Para convenciones anuales, comités directivos y foros de liderazgo. Cómo la Segunda Derivada, el Autogobierno y la Regla 7 de 10 evitan hoyos explosivos bajo incertidumbre.',
+        'Dirigida a convenciones anuales, consejos de administración, comités directivos, foros empresariales y encuentros del sector asegurador y de industrias de alta exigencia operativa.',
       number: '01',
     },
     {
@@ -18,7 +18,7 @@ export const CorePillars: React.FC = () => {
       title: 'Taller Ejecutivo',
       subtitle: 'El Método M.E.T.A. aplicado a la Ejecución Directiva',
       audience:
-        'Para equipos gerenciales y líderes de proyecto. Diagnóstico en vivo de cuellos de botella, estrategias de Lay-up y protocolos de Recovery. Incluye ejemplar de 5 Reglas de Oro de Campos y guía táctica para cada participante.',
+        'Dirigido a equipos gerenciales, mandos medios y líderes de proyecto. Protocolos de Lay-up, Recovery y Física de la Humildad. Incluye ejemplar de bolsillo y guía táctica.',
       number: '02',
     },
     {
@@ -27,7 +27,7 @@ export const CorePillars: React.FC = () => {
       title: 'Experiencia en Campo',
       subtitle: 'Liderazgo y Gestión de Riesgos en el Green',
       audience:
-        'Jornada vivencial para desarrollar liderazgo y gestión de riesgos en el campo, abierta a golfistas y a personas sin experiencia previa.',
+        'Clínica vivencial y recorrido guiado en foursomes para consejos, clientes VIP y directivos (golfistas y no golfistas), con sesión de cierre y reflexión en el Hoyo 19 y kit de campo.',
       number: '03',
     },
   ];
@@ -47,8 +47,7 @@ export const CorePillars: React.FC = () => {
             en herramientas directivas de alto impacto para tu organización.
           </p>
           <p className="inline-block rounded-xl border border-vermilion/20 bg-white px-5 py-3 text-sm sm:text-base font-semibold text-obsidian shadow-sm">
-            Todos los programas son aptos para golfistas y público no golfista;
-            no necesitas equipo propio.
+            Todos nuestros programas están diseñados tanto para golfistas como para público no golfista, sin requerir experiencia previa ni equipo propio.
           </p>
           <a
             href="./brochure-conferencias-talleres.pdf"

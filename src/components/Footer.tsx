@@ -101,7 +101,7 @@ export const Footer: React.FC = () => {
             CaRIsma
           </span>
           <div className="text-center sm:text-right space-y-1">
-            <p> Derechos de Autor en trámite ante INDAUTOR (folio 03-2026-112312253200-01) y marca MÉTODO M.E.T.A. en trámite ante el IMPI en Clase 41 (Exp. 3750512).</p>
+            <p>Obra literaria con Derechos de Autor en trámite ante INDAUTOR (folio 03-2026-112312253200-01). Marca MÉTODO M.E.T.A. en trámite ante el IMPI en Clase 41 (Exp. 3750512).</p>
           </div>
         </div>
       </div>

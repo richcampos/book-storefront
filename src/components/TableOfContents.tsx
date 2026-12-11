@@ -34,7 +34,7 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({ onOpenReader }
                 <div className="flex flex-wrap gap-2">
                   <span className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-[0.16em] text-vermilion bg-vermilion-light px-3 py-2 rounded-full">
                     <CalendarDays className="w-4 h-4" />
-                    Disponible a partir del 18 de diciembre
+                    Amazon · 18 de diciembre de 2026
                   </span>
                 </div>
                 <div>
@@ -46,18 +46,21 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({ onOpenReader }
                   </p>
                 </div>
                 <p className="text-sm sm:text-base text-obsidian/75 leading-relaxed">
-                  Apenas uno de cada cuatro golfistas recreativos logra romper la barrera de los 90 golpes de forma consistente. En esta guía práctica de bolsillo (5&quot; × 8&quot;, 91 páginas, diseñada para llevar en la bolsa de golf), aprenderás a aplicar el Ciclo M.E.T.A. (Medir, Elegir, Tirar, Aprender) y las 5 Reglas de Oro (Autogobierno, Recovery, Lay-up, Approach y Putting) para dominar el Bogey Inteligente (+1 por hoyo), eliminar los triples bogeys y disfrutar cada ronda con serenidad.
+                  En esta guía práctica de bolsillo (5&quot; × 8&quot;, 91 páginas, diseñada para llevar en la bolsa de golf), aprenderás a aplicar el Ciclo M.E.T.A. (Medir, Elegir, Tirar, Aprender) y las 5 Reglas de Oro (Autogobierno, Recovery, Lay-up, Approach y Putting) para dominar el Bogey Inteligente (+1 por hoyo) y disfrutar cada ronda con serenidad.
                 </p>
                 <p className="text-sm sm:text-base text-obsidian/75 leading-relaxed">
-                  <strong className="text-obsidian">Incluye:</strong> 6 diagramas tácticos, Tabla de Registro de Distancias, Bitácora de Ronda y acceso por Código QR a la Bóveda Digital.
+                  <strong className="text-obsidian">Formato y contenido:</strong> 5&quot; × 8&quot;, 91 páginas, 6 diagramas tácticos, Tabla de Registro de Distancias, Bitácora de Ronda y acceso por Código QR a la Bóveda Digital.
+                </p>
+                <p className="text-sm sm:text-base font-semibold text-obsidian/75">
+                  Edición física local disponible a partir de enero de 2027.
                 </p>
                 <div className="rounded-2xl bg-white/80 border border-obsidian/10 p-4 sm:p-5">
-                  <h4 className="font-display font-bold text-obsidian">Ediciones disponibles desde el 18 de diciembre:</h4>
+                  <h4 className="font-display font-bold text-obsidian">Ediciones Amazon desde el 18 de diciembre de 2026:</h4>
                   <ul className="mt-3 grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm text-obsidian/75">
                     <li><strong className="text-obsidian">Tapa blanda (Amazon KDP):</strong> $16.99 USD (~$340 MXN)</li>
                     <li><strong className="text-obsidian">Kindle eBook:</strong> $6.99 USD (~$140 MXN)</li>
                     <li><strong className="text-obsidian">Ejemplar físico directo / firmado:</strong> $350–$390 MXN</li>
-                    <li><strong className="text-obsidian">Lotes para Torneos (50+ copias) y Pro-Shops:</strong> Precio especial B2B</li>
+                    <li><strong className="text-obsidian">Lotes corporativos (50+ copias) y Pro-Shops:</strong> Precio especial B2B</li>
                   </ul>
                 </div>
                 <div className="flex flex-col sm:flex-row gap-3">
@@ -84,10 +87,10 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({ onOpenReader }
             </div>
           </article>
 
-          <article className="rounded-2xl border border-obsidian/10 bg-obsidian text-white p-5 sm:p-7 lg:mx-auto lg:w-4/5">
+          <article className="rounded-2xl border border-obsidian/10 bg-alabaster text-obsidian p-5 sm:p-7 lg:mx-auto lg:w-4/5">
             <div className="flex flex-col md:flex-row md:items-start gap-5 md:gap-8">
               <div className="shrink-0">
-                <span className="inline-flex text-[11px] font-mono font-bold uppercase tracking-[0.14em] text-amber-gold bg-white/10 px-3 py-2 rounded-full">
+                <span className="inline-flex text-[11px] font-mono font-bold uppercase tracking-[0.14em] text-obsidian/65 bg-white px-3 py-2 rounded-full">
                   Próximamente · 2027
                 </span>
               </div>
@@ -95,23 +98,23 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({ onOpenReader }
                 <h3 className="font-display font-extrabold text-2xl sm:text-3xl leading-tight">
                   La Segunda Derivada
                 </h3>
-                <p className="font-semibold text-white/80">
+                <p className="font-semibold text-obsidian/75">
                   Liderazgo, gestión de riesgos y decisiones bajo presión
                 </p>
-                <p className="text-sm sm:text-base text-white/70 leading-relaxed">
+                <p className="text-sm sm:text-base text-obsidian/65 leading-relaxed">
                   Los grandes desastres corporativos rara vez nacen del primer error, sino de la decisión emocional inmediata que se toma para intentar compensarlo. Basado en casi cuarenta años de trayectoria en alta dirección y prevención de riesgos industriales, este libro traduce el principio del Bogey Inteligente y el Método M.E.T.A. a la sala de juntas: cómo evaluar la consecuencia de las consecuencias y blindar los resultados cuando el margen de error es mínimo.
                 </p>
                 <div className="flex flex-col sm:flex-row sm:items-center gap-3 pt-1">
                   <a
                     href="mailto:contacto@carisma.com.mx?subject=Lista%20de%20espera%20-%20La%20Segunda%20Derivada"
-                    className="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-white text-obsidian text-sm font-bold hover:bg-alabaster transition-colors"
+                    className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg border border-obsidian/20 bg-white text-obsidian/80 text-sm font-semibold hover:border-obsidian/40 hover:text-obsidian transition-colors"
                   >
                     <Mail className="w-4 h-4" />
                     Unirme a la lista de espera
                   </a>
                   <a
                     href="#services"
-                    className="inline-flex items-center gap-2 text-sm font-semibold text-white/75 hover:text-white transition-colors"
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-obsidian/60 hover:text-obsidian transition-colors"
                   >
                     ¿Quieres llevar esta metodología a tu empresa hoy? Conoce la Conferencia Magistral
                     <ArrowUpRight className="w-4 h-4 shrink-0" />

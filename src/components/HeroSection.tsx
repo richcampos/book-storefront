@@ -26,13 +26,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 Estrategia bajo presión: Del campo de golf a la alta dirección.
               </h1>
               <p className="text-base sm:text-lg text-obsidian/75 leading-relaxed max-w-2xl">
-                Liderazgo, resiliencia y toma de decisiones cuando el margen de
-                error es mínimo. Descubre el Método M.E.T.A. aplicado a la alta
-                gerencia y al golf estratégico.
-              </p>
-              <p className="text-sm sm:text-base font-semibold text-obsidian bg-white border-l-4 border-vermilion rounded-r-lg px-4 py-3 shadow-sm">
-                Disponible el 18 de diciembre de 2026 en Amazon (Kindle y Tapa
-                blanda) y desde enero de 2027 en edición física local
+                Liderazgo, resiliencia y toma de decisiones cuando el margen de error es mínimo.
+                Descubre el Método M.E.T.A. aplicado a la alta gerencia y al golf estratégico
+                (apto para golfistas y público no golfista).
               </p>
             </div>
 
@@ -47,7 +43,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 href="#services"
                 className="inline-flex items-center justify-center px-6 py-3.5 rounded-lg text-sm sm:text-base font-bold text-obsidian bg-white border border-obsidian/20 hover:border-obsidian/40 transition-colors shadow-sm"
               >
-                Servicios y Clínicas
+                Conferencias y Talleres
               </a>
             </div>
 

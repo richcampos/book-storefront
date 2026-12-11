@@ -50,8 +50,11 @@ export const Book3DShowcase: React.FC<Book3DShowcaseProps> = ({ onOpenReader }) 
         className="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-obsidian/70 hover:text-vermilion transition-colors group"
       >
         <span className="w-2 h-2 rounded-full bg-vermilion animate-pulse" />
-        <span>Lee el Capítulo 1: «La batalla antes del golpe»</span>
+        <span>Haz clic en la portada para leer el Capítulo 1 gratis.</span>
       </button>
+      <p className="mt-2 max-w-sm text-center text-xs leading-relaxed text-obsidian/60">
+        Disponible a partir del 18 de diciembre de 2026 en Amazon (tapa blanda y Kindle) y desde enero de 2027 en edición física local.
+      </p>
     </div>
   );
 };
