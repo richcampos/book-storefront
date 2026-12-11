@@ -5,16 +5,15 @@ import {
   Sun,
   Moon,
   Coffee,
-  ShoppingBag,
+  MessageCircle,
   ChevronLeft,
   ChevronRight,
 } from 'lucide-react';
-import { CHAPTER_ONE_EXCERPT, FORMAT_OPTIONS, BookFormat } from '../data/bookData';
+import { CHAPTER_ONE_EXCERPT } from '../data/bookData';
 
 interface ChapterReaderModalProps {
   isOpen: boolean;
   onClose: () => void;
-  onAddToCart: (format: BookFormat) => void;
 }
 
 type ReaderTheme = 'paper' | 'sepia' | 'night';
@@ -22,7 +21,6 @@ type ReaderTheme = 'paper' | 'sepia' | 'night';
 export const ChapterReaderModal: React.FC<ChapterReaderModalProps> = ({
   isOpen,
   onClose,
-  onAddToCart,
 }) => {
   const [theme, setTheme] = useState<ReaderTheme>('paper');
   const [fontScale, setFontScale] = useState<'base' | 'lg' | 'xl'>('lg');
@@ -32,7 +30,6 @@ export const ChapterReaderModal: React.FC<ChapterReaderModalProps> = ({
 
   const pages = CHAPTER_ONE_EXCERPT.pages;
   const currentPage = pages[activePageIdx];
-  const bundleFormat = FORMAT_OPTIONS[0];
 
   const themeClasses: Record<ReaderTheme, string> = {
     paper: 'bg-[#FAF8F5] text-[#141619]',
@@ -56,7 +53,7 @@ export const ChapterReaderModal: React.FC<ChapterReaderModalProps> = ({
           <div className="flex items-center gap-2.5">
             <BookOpen className="w-4 h-4 text-vermilion" />
             <span className="text-xs font-mono uppercase tracking-widest font-bold opacity-75">
-              VISTA PREVIA • {CHAPTER_ONE_EXCERPT.chapterNumber}
+              LECTURA DEL CAPÍTULO • {CHAPTER_ONE_EXCERPT.chapterNumber}
             </span>
           </div>
 
@@ -136,14 +133,16 @@ export const ChapterReaderModal: React.FC<ChapterReaderModalProps> = ({
               <h2 className="font-display font-extrabold text-3xl sm:text-4xl tracking-tight">
                 {CHAPTER_ONE_EXCERPT.title}
               </h2>
-              <blockquote className="font-serif italic text-lg opacity-80 border-l-2 border-vermilion pl-4 pt-1">
-                {CHAPTER_ONE_EXCERPT.epigraph}
-              </blockquote>
+              {CHAPTER_ONE_EXCERPT.epigraph && (
+                <blockquote className="font-serif italic text-lg opacity-80 border-l-2 border-vermilion pl-4 pt-1">
+                  {CHAPTER_ONE_EXCERPT.epigraph}
+                </blockquote>
+              )}
             </div>
           )}
 
           <div className="flex items-center justify-between text-xs font-mono opacity-50">
-            <span>CADENCIA PROFUNDA — Ismael Campos Rodríguez</span>
+            <span>5 REGLAS DE ORO DE CAMPOS — Ismael Campos Rodríguez</span>
             <span>PÁGINA {currentPage.pageNumber} DE 312</span>
           </div>
 
@@ -199,17 +198,16 @@ export const ChapterReaderModal: React.FC<ChapterReaderModalProps> = ({
             </button>
           </div>
 
-          <button
-            type="button"
-            onClick={() => {
-              onClose();
-              onAddToCart(bundleFormat);
-            }}
+          <a
+            href="https://wa.me/525647718542"
+            target="_blank"
+            rel="noreferrer"
+            onClick={onClose}
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-vermilion hover:bg-vermilion-hover text-white font-sans font-bold text-xs sm:text-sm shadow-md transition-colors"
           >
-            <ShoppingBag className="w-4 h-4" />
-            <span>Obtener Libro Completo + Kit ($39)</span>
-          </button>
+            <MessageCircle className="w-4 h-4" />
+            <span>Reservar 5 Reglas de Oro</span>
+          </a>
         </div>
       </div>
     </div>
