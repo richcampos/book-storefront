@@ -31,10 +31,12 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({ onOpenReader }
                 </div>
               </div>
               <div className="space-y-5">
-                <span className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-[0.16em] text-vermilion bg-vermilion-light px-3 py-2 rounded-full">
-                  <CalendarDays className="w-4 h-4" />
-                  Disponible a partir del 18 de diciembre
-                </span>
+                <div className="flex flex-wrap gap-2">
+                  <span className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-[0.16em] text-vermilion bg-vermilion-light px-3 py-2 rounded-full">
+                    <CalendarDays className="w-4 h-4" />
+                    Disponible a partir del 18 de diciembre
+                  </span>
+                </div>
                 <div>
                   <h3 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-obsidian">
                     5 Reglas de Oro de Campos
@@ -101,7 +103,7 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({ onOpenReader }
                 </p>
                 <div className="flex flex-col sm:flex-row sm:items-center gap-3 pt-1">
                   <a
-                    href="mailto:camposrismael@gmail.com?subject=Lista%20de%20espera%20-%20La%20Segunda%20Derivada"
+                    href="mailto:contacto@carisma.com.mx?subject=Lista%20de%20espera%20-%20La%20Segunda%20Derivada"
                     className="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-white text-obsidian text-sm font-bold hover:bg-alabaster transition-colors"
                   >
                     <Mail className="w-4 h-4" />
