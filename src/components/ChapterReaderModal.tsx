@@ -44,7 +44,12 @@ export const ChapterReaderModal: React.FC<ChapterReaderModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-obsidian/75 backdrop-blur-sm">
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-obsidian/75 backdrop-blur-sm"
+      onClick={(event) => {
+        if (event.target === event.currentTarget) onClose();
+      }}
+    >
       <div
         className={`relative w-full max-w-3xl max-h-[90vh] rounded-3xl shadow-2xl border border-obsidian/20 flex flex-col overflow-hidden transition-colors duration-200 ${themeClasses[theme]}`}
       >
