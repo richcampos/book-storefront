@@ -1,21 +1,20 @@
-import React from 'react';
-import { ShoppingBag, Sparkles } from 'lucide-react';
+import React, { useState } from 'react';
+import { Menu, X } from 'lucide-react';
 
 interface NavbarProps {
   cartCount: number;
   onOpenCart: () => void;
 }
 
-export const Navbar: React.FC<NavbarProps> = ({
-  cartCount,
-  onOpenCart,
-}) => {
+export const Navbar: React.FC<NavbarProps> = () => {
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
   return (
     <header className="sticky top-0 z-40 w-full">
       {/* Top Announcement Bar */}
 
       {/* Main Navigation */}
-      <div className="bg-alabaster/90 backdrop-blur-md border-b border-obsidian/10">
+      <div className="relative bg-alabaster/90 backdrop-blur-md border-b border-obsidian/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           {/* Brand Logo */}
           <a href="#" className="flex items-center gap-3 group">
@@ -26,7 +25,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               <span className="font-display font-extrabold text-base tracking-tight leading-none text-obsidian">
                 CaRIsma
               </span>
-              <span className="text-[11px] text-obsidian/60 font-medium tracking-wider uppercase mt-0.5">
+              <span className="hidden sm:inline text-[11px] text-obsidian/60 font-medium tracking-wider uppercase mt-0.5">
                 Por Ismael Campos Rodríguez
               </span>
             </div>
@@ -49,28 +48,64 @@ export const Navbar: React.FC<NavbarProps> = ({
           </nav>
 
           {/* Actions */}
-          <div className="flex items-center gap-2.5 sm:gap-3">
+          <div className="flex items-center gap-2">
             <a
               href="#las-5-reglas"
-              className="inline-flex items-center px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-white bg-vermilion hover:bg-vermilion-hover transition-all shadow-sm"
+              className="inline-flex items-center px-3 sm:px-4 py-2 rounded-lg text-[11px] sm:text-sm font-bold text-white bg-vermilion hover:bg-vermilion-hover transition-all shadow-sm"
             >
               Preventa · 18 dic
             </a>
 
-            {/* <button
-              onClick={onOpenCart}
-              aria-label="Abrir bolsa de compras"
-              className="relative inline-flex items-center justify-center w-10 h-10 rounded-lg bg-white border border-obsidian/15 hover:border-obsidian/40 text-obsidian transition-all"
+            <button
+              type="button"
+              aria-label={isMobileMenuOpen ? 'Cerrar menú' : 'Abrir menú'}
+              aria-expanded={isMobileMenuOpen}
+              aria-controls="mobile-navigation"
+              onClick={() => setIsMobileMenuOpen((open) => !open)}
+              className="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-obsidian/15 bg-white text-obsidian hover:border-obsidian/40 transition-colors"
             >
-              <ShoppingBag className="w-4 h-4" />
-              {cartCount > 0 && (
-                <span className="absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-vermilion text-white text-[11px] font-bold flex items-center justify-center shadow">
-                  {cartCount}
-                </span>
-              )}
-            </button> */}
+              {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+            </button>
           </div>
         </div>
+        {isMobileMenuOpen && (
+          <nav
+            id="mobile-navigation"
+            aria-label="Navegación móvil"
+            className="md:hidden absolute inset-x-0 top-full border-b border-obsidian/10 bg-alabaster shadow-lg"
+          >
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-col text-sm font-medium text-obsidian/75">
+              <a
+                href="#inside"
+                onClick={() => setIsMobileMenuOpen(false)}
+                className="px-3 py-3 rounded-lg hover:bg-white hover:text-vermilion transition-colors"
+              >
+                Los Libros
+              </a>
+              <a
+                href="#services"
+                onClick={() => setIsMobileMenuOpen(false)}
+                className="px-3 py-3 rounded-lg hover:bg-white hover:text-vermilion transition-colors"
+              >
+                Conferencias y Talleres
+              </a>
+              <a
+                href="#author"
+                onClick={() => setIsMobileMenuOpen(false)}
+                className="px-3 py-3 rounded-lg hover:bg-white hover:text-vermilion transition-colors"
+              >
+                El Autor
+              </a>
+              <a
+                href="#recursos"
+                onClick={() => setIsMobileMenuOpen(false)}
+                className="px-3 py-3 rounded-lg hover:bg-white hover:text-vermilion transition-colors"
+              >
+                Recursos
+              </a>
+            </div>
+          </nav>
+        )}
       </div>
     </header>
   );
