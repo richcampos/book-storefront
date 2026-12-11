@@ -21,7 +21,7 @@ export const Book3DShowcase: React.FC<Book3DShowcaseProps> = ({ onOpenReader }) 
         aria-label="Leer el Capítulo 1 de 5 Reglas de Oro de Campos"
         className="perspective-1200 cursor-pointer group relative my-2"
       >
-        <div className="relative w-[280px] sm:w-[330px] h-[410px] sm:h-[470px] book-tilt shadow-book rounded-r-xl rounded-l-[4px] bg-[#141619] text-alabaster border border-obsidian/20 flex flex-col justify-between p-6 sm:p-7 overflow-hidden">
+        <div className="relative w-[280px] h-[420px] sm:w-[330px] sm:h-[495px] book-tilt shadow-book rounded-r-xl rounded-l-[4px] bg-[#141619] text-alabaster border border-obsidian/20 flex flex-col justify-between p-6 sm:p-7 overflow-hidden">
           {/* Full-Bleed Uploaded Artwork Background */}
           <img
             src="IMG_0278.jpeg"

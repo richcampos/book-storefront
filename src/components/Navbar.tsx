@@ -1,12 +1,14 @@
 import React, { useState } from 'react';
-import { Menu, X } from 'lucide-react';
+import { Menu, Moon, Sun, X } from 'lucide-react';
 
 interface NavbarProps {
   cartCount: number;
   onOpenCart: () => void;
+  isDarkMode: boolean;
+  onToggleDarkMode: () => void;
 }
 
-export const Navbar: React.FC<NavbarProps> = () => {
+export const Navbar: React.FC<NavbarProps> = ({ isDarkMode, onToggleDarkMode }) => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   return (
@@ -48,13 +50,23 @@ export const Navbar: React.FC<NavbarProps> = () => {
           </nav>
 
           {/* Actions */}
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2">
             <a
               href="#las-5-reglas"
-              className="inline-flex items-center px-3 sm:px-4 py-2 rounded-lg text-[11px] sm:text-sm font-bold text-white bg-vermilion hover:bg-vermilion-hover transition-all shadow-sm"
+              className="inline-flex items-center px-2 sm:px-4 py-2 rounded-lg text-[10px] sm:text-sm font-bold text-white bg-vermilion hover:bg-vermilion-hover transition-all shadow-sm"
             >
               Preventa · 18 dic
             </a>
+
+            <button
+              type="button"
+              onClick={onToggleDarkMode}
+              aria-label={isDarkMode ? 'Activar modo claro' : 'Activar modo oscuro'}
+              title={isDarkMode ? 'Activar modo claro' : 'Activar modo oscuro'}
+              className="inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-lg border border-obsidian/15 bg-white text-obsidian hover:border-obsidian/40 transition-colors"
+            >
+              {isDarkMode ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+            </button>
 
             <button
               type="button"

@@ -2,6 +2,88 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  color-scheme: light;
+  --color-alabaster: 250 248 245;
+  --color-obsidian: 17 19 21;
+  --color-vermilion: 20 46 25;
+  --color-vermilion-hover: 15 36 19;
+  --color-vermilion-light: 237 243 238;
+  --color-amber-gold: 138 109 40;
+}
+
+html.dark {
+  color-scheme: dark;
+  --color-alabaster: 248 247 242;
+  --color-obsidian: 235 238 234;
+  --color-vermilion: 113 165 124;
+  --color-vermilion-hover: 133 184 143;
+  --color-vermilion-light: 38 57 43;
+  --color-amber-gold: 211 180 106;
+}
+
+html.dark .bg-alabaster,
+html.dark [class~="bg-alabaster/70"],
+html.dark [class~="bg-alabaster/90"] {
+  background-color: rgb(25 29 26 / 1);
+}
+
+html.dark .bg-obsidian {
+  background-color: rgb(10 12 11 / 1);
+}
+
+html.dark [class~="bg-obsidian/60"] {
+  background-color: rgb(10 12 11 / 0.6);
+}
+
+html.dark [class~="bg-obsidian/75"] {
+  background-color: rgb(10 12 11 / 0.75);
+}
+
+html.dark .bg-white,
+html.dark [class~="bg-white/80"] {
+  background-color: rgb(33 37 34 / 1);
+}
+
+html.dark [class~="bg-white/80"] {
+  background-color: rgb(33 37 34 / 0.8);
+}
+
+html.dark [class~="hover:bg-white"]:hover {
+  background-color: rgb(33 37 34 / 1);
+}
+
+html.dark body {
+  background-color: rgb(17 19 21);
+}
+
+html.dark [class*="text-obsidian"] {
+  color: #fff !important;
+}
+
+html.dark [class*="text-vermilion"] {
+  color: #f3cc74 !important;
+}
+
+html.dark input,
+html.dark textarea,
+html.dark select {
+  color: #fff !important;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #fff !important;
+  opacity: 1;
+}
+
+html.dark .bg-editorial-grid {
+  background-color: rgb(17 19 21);
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+}
+
 @layer utilities {
   .perspective-1200 {
     perspective: 1200px;

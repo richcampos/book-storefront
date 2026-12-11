@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
+  darkMode: 'class',
   content: [
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
@@ -7,15 +8,15 @@ export default {
   theme: {
     extend: {
       colors: {
-        alabaster: '#FAF8F5',
-        obsidian: '#111315',
+        alabaster: 'rgb(var(--color-alabaster) / <alpha-value>)',
+        obsidian: 'rgb(var(--color-obsidian) / <alpha-value>)',
         vermilion: {
-          DEFAULT: '#142E19',
-          hover: '#0F2413',
-          light: '#EDF3EE',
+          DEFAULT: 'rgb(var(--color-vermilion) / <alpha-value>)',
+          hover: 'rgb(var(--color-vermilion-hover) / <alpha-value>)',
+          light: 'rgb(var(--color-vermilion-light) / <alpha-value>)',
         },
         amber: {
-          gold: '#8A6D28',
+          gold: 'rgb(var(--color-amber-gold) / <alpha-value>)',
         },
       },
       fontFamily: {

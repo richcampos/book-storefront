@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { BookFormat, FormatId } from './data/bookData';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
@@ -15,11 +15,43 @@ import { LeadMagnetSection } from './components/LeadMagnetSection';
 import { ChapterReaderModal } from './components/ChapterReaderModal';
 import { CartDrawer, CartItem } from './components/CartDrawer';
 
+type ThemePreference = 'system' | 'light' | 'dark';
+
+const getInitialThemePreference = (): ThemePreference => {
+  const savedPreference = window.localStorage.getItem('carisma-theme');
+  return savedPreference === 'light' || savedPreference === 'dark'
+    ? savedPreference
+    : 'system';
+};
+
 export function App() {
   const [selectedFormat, setSelectedFormat] = useState<FormatId>('bundle');
   const [isReaderOpen, setIsReaderOpen] = useState<boolean>(false);
   const [isCartOpen, setIsCartOpen] = useState<boolean>(false);
   const [cartItems, setCartItems] = useState<CartItem[]>([]);
+  const [themePreference, setThemePreference] = useState<ThemePreference>(getInitialThemePreference);
+  const [systemPrefersDark, setSystemPrefersDark] = useState(
+    () => window.matchMedia('(prefers-color-scheme: dark)').matches
+  );
+  const isDarkMode = themePreference === 'dark' || (themePreference === 'system' && systemPrefersDark);
+
+  useEffect(() => {
+    const colorScheme = window.matchMedia('(prefers-color-scheme: dark)');
+    const updateSystemPreference = () => setSystemPrefersDark(colorScheme.matches);
+    colorScheme.addEventListener('change', updateSystemPreference);
+    return () => colorScheme.removeEventListener('change', updateSystemPreference);
+  }, []);
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', isDarkMode);
+    document.documentElement.style.colorScheme = isDarkMode ? 'dark' : 'light';
+  }, [isDarkMode]);
+
+  const handleToggleDarkMode = () => {
+    const nextPreference = isDarkMode ? 'light' : 'dark';
+    window.localStorage.setItem('carisma-theme', nextPreference);
+    setThemePreference(nextPreference);
+  };
 
   const handleAddToCart = (format: BookFormat) => {
     setCartItems((prev) => {
@@ -63,6 +95,8 @@ export function App() {
       <Navbar
         cartCount={totalCartCount}
         onOpenCart={() => setIsCartOpen(true)}
+        isDarkMode={isDarkMode}
+        onToggleDarkMode={handleToggleDarkMode}
       />
 
       <main className="flex-1">
