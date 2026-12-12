@@ -11,6 +11,9 @@ export const CONTACT_INTERESTS = [
 
 export type ContactInterest = (typeof CONTACT_INTERESTS)[number];
 
+const isValidEmail = (value: string) =>
+  /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim());
+
 interface FooterProps {
   interest: ContactInterest;
   onInterestChange: (interest: ContactInterest) => void;
@@ -18,16 +21,37 @@ interface FooterProps {
 
 export const Footer: React.FC<FooterProps> = ({ interest, onInterestChange }) => {
   const [email, setEmail] = useState('');
+  const [emailError, setEmailError] = useState('');
+  const [submissionStatus, setSubmissionStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
 
-  const handleSubmit = (event: React.FormEvent) => {
+  const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    if (!email.trim()) return;
+    if (!isValidEmail(email)) {
+      setEmailError('Ingresa un correo válido, por ejemplo nombre@dominio.com.');
+      return;
+    }
 
-    const subject = encodeURIComponent(`Consulta: ${interest}`);
-    const body = encodeURIComponent(
-      `Motivo de contacto: ${interest}\nCorreo de contacto: ${email}`
-    );
-    window.location.href = `mailto:contacto@carisma.com.mx?subject=${subject}&body=${body}`;
+    setSubmissionStatus('sending');
+
+    try {
+      const response = await fetch('https://formspree.io/f/xwlblwzk', {
+        method: 'POST',
+        body: new FormData(event.currentTarget),
+        headers: { Accept: 'application/json' },
+      });
+
+      if (!response.ok) {
+        console.error(`Formspree submission failed with status ${response.status}`);
+        setSubmissionStatus('error');
+        return;
+      }
+
+      setSubmissionStatus('success');
+      setEmail('');
+    } catch (error) {
+      console.error('Unable to submit the contact form to Formspree', error);
+      setSubmissionStatus('error');
+    }
   };
 
   return (
@@ -75,6 +99,7 @@ export const Footer: React.FC<FooterProps> = ({ interest, onInterestChange }) =>
               </span>
               <select
                 id="contact-interest"
+                name="interest"
                 value={interest}
                 onChange={(event) => {
                   const selectedInterest = CONTACT_INTERESTS.find(
@@ -99,21 +124,58 @@ export const Footer: React.FC<FooterProps> = ({ interest, onInterestChange }) =>
               <input
                 id="contact-email"
                 type="email"
+                name="email"
                 required
                 value={email}
-                onChange={(event) => setEmail(event.target.value)}
+                onChange={(event) => {
+                  const value = event.target.value;
+                  setEmail(value);
+                  setSubmissionStatus('idle');
+                  if (emailError) {
+                    setEmailError(
+                      isValidEmail(value)
+                        ? ''
+                        : 'Ingresa un correo válido, por ejemplo nombre@dominio.com.'
+                    );
+                  }
+                }}
+                onBlur={() => {
+                  setEmailError(
+                    isValidEmail(email)
+                      ? ''
+                      : 'Ingresa un correo válido, por ejemplo nombre@dominio.com.'
+                  );
+                }}
+                aria-invalid={Boolean(emailError)}
+                aria-describedby={emailError ? 'contact-email-error' : undefined}
                 placeholder="nombre@empresa.com"
                 className="w-full px-4 py-3.5 rounded-xl bg-white text-obsidian text-sm border border-white/20 placeholder:text-obsidian/45 focus:outline-none focus:ring-2 focus:ring-vermilion"
               />
+              {emailError && (
+                <span id="contact-email-error" className="mt-1 block text-sm text-rose-300">
+                  {emailError}
+                </span>
+              )}
             </label>
 
             <button
               type="submit"
-              className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-vermilion text-white text-sm font-bold hover:bg-vermilion-hover transition-colors"
+              disabled={submissionStatus === 'sending'}
+              className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-vermilion text-white text-sm font-bold hover:bg-vermilion-hover disabled:opacity-60 disabled:cursor-wait transition-colors"
             >
               <Send className="w-4 h-4" />
-              Enviar consulta
+              {submissionStatus === 'sending' ? 'Enviando...' : 'Enviar consulta'}
             </button>
+            {submissionStatus === 'success' && (
+              <p role="status" className="text-sm text-emerald-300">
+                Tu consulta fue enviada. Te responderemos pronto.
+              </p>
+            )}
+            {submissionStatus === 'error' && (
+              <p role="alert" className="text-sm text-rose-300">
+                No se pudo enviar tu consulta. Inténtalo de nuevo o escríbenos a contacto@carisma.com.mx.
+              </p>
+            )}
           </form>
         </div>
 
