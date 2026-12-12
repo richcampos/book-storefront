@@ -65,6 +65,14 @@ html.dark [class*="text-vermilion"] {
   color: #f3cc74 !important;
 }
 
+html.dark [class~="bg-vermilion-light"] {
+  background-color: #26392b !important;
+}
+
+html.dark [class~="border-vermilion/20"] {
+  border-color: rgb(243 204 116 / 0.35) !important;
+}
+
 html.dark input,
 html.dark textarea,
 html.dark select {
