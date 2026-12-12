@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUpRight, BookOpen, CalendarDays, Mail, MessageCircle } from 'lucide-react';
+import { ArrowUpRight, BookOpen, CalendarDays, MessageCircle } from 'lucide-react';
 
 interface TableOfContentsProps {
   onOpenReader: () => void;
@@ -105,13 +105,6 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({ onOpenReader }
                   Los grandes desastres corporativos rara vez nacen del primer error, sino de la decisión emocional inmediata que se toma para intentar compensarlo. Basado en casi cuarenta años de trayectoria en alta dirección y prevención de riesgos industriales, este libro traduce el principio del Bogey Inteligente y el Método M.E.T.A. a la sala de juntas: cómo evaluar la consecuencia de las consecuencias y blindar los resultados cuando el margen de error es mínimo.
                 </p>
                 <div className="flex flex-col sm:flex-row sm:items-center gap-3 pt-1">
-                  <a
-                    href="mailto:contacto@carisma.com.mx?subject=Lista%20de%20espera%20-%20La%20Segunda%20Derivada"
-                    className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg border border-obsidian/20 bg-white text-obsidian/80 text-sm font-semibold hover:border-obsidian/40 hover:text-obsidian transition-colors"
-                  >
-                    <Mail className="w-4 h-4" />
-                    Unirme a la lista de espera
-                  </a>
                   <a
                     href="#services"
                     className="inline-flex items-center gap-2 text-sm font-semibold text-obsidian/60 hover:text-obsidian transition-colors"
