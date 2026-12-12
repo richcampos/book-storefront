@@ -47,6 +47,9 @@ export const Navbar: React.FC<NavbarProps> = ({ isDarkMode, onToggleDarkMode }) 
             <a href="#recursos" className="hover:text-vermilion transition-colors">
               Recursos
             </a>
+            <a href="#contacto" className="hover:text-vermilion transition-colors">
+              Contacto
+            </a>
           </nav>
 
           {/* Actions */}
@@ -114,6 +117,13 @@ export const Navbar: React.FC<NavbarProps> = ({ isDarkMode, onToggleDarkMode }) 
                 className="px-3 py-3 rounded-lg hover:bg-white hover:text-vermilion transition-colors"
               >
                 Recursos
+              </a>
+              <a
+                href="#contacto"
+                onClick={() => setIsMobileMenuOpen(false)}
+                className="px-3 py-3 rounded-lg hover:bg-white hover:text-vermilion transition-colors"
+              >
+                Contacto
               </a>
             </div>
           </nav>
