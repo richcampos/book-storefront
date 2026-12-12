@@ -1,9 +1,23 @@
 import React, { useState } from 'react';
 import { Mail, MessageCircle, Send } from 'lucide-react';
 
-export const Footer: React.FC = () => {
+export const CONTACT_INTERESTS = [
+  'Compra de libros por volumen',
+  'Conferencia Magistral',
+  'Taller Ejecutivo',
+  'Experiencia en Campo',
+  'Consultoría CaRIsma',
+] as const;
+
+export type ContactInterest = (typeof CONTACT_INTERESTS)[number];
+
+interface FooterProps {
+  interest: ContactInterest;
+  onInterestChange: (interest: ContactInterest) => void;
+}
+
+export const Footer: React.FC<FooterProps> = ({ interest, onInterestChange }) => {
   const [email, setEmail] = useState('');
-  const [interest, setInterest] = useState('Compra de libros por volumen');
 
   const handleSubmit = (event: React.FormEvent) => {
     event.preventDefault();
@@ -62,12 +76,19 @@ export const Footer: React.FC = () => {
               <select
                 id="contact-interest"
                 value={interest}
-                onChange={(event) => setInterest(event.target.value)}
+                onChange={(event) => {
+                  const selectedInterest = CONTACT_INTERESTS.find(
+                    (option) => option === event.currentTarget.value
+                  );
+                  if (selectedInterest) onInterestChange(selectedInterest);
+                }}
                 className="w-full px-4 py-3.5 rounded-xl bg-white text-obsidian text-sm border border-white/20 focus:outline-none focus:ring-2 focus:ring-vermilion"
               >
-                <option>Compra de libros por volumen</option>
-                <option>Cotizar Conferencia/Taller</option>
-                <option>Consultoría CaRIsma</option>
+                {CONTACT_INTERESTS.map((option) => (
+                  <option key={option} value={option}>
+                    {option}
+                  </option>
+                ))}
               </select>
             </label>
 

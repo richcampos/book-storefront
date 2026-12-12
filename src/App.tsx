@@ -11,6 +11,7 @@ import { AuthorSection } from './components/AuthorSection';
 import { PricingSection } from './components/PricingSection';
 import { FaqSection } from './components/FaqSection';
 import { Footer } from './components/Footer';
+import type { ContactInterest } from './components/Footer';
 import { LeadMagnetSection } from './components/LeadMagnetSection';
 import { ChapterReaderModal } from './components/ChapterReaderModal';
 import { CartDrawer, CartItem } from './components/CartDrawer';
@@ -29,6 +30,7 @@ export function App() {
   const [isReaderOpen, setIsReaderOpen] = useState<boolean>(false);
   const [isCartOpen, setIsCartOpen] = useState<boolean>(false);
   const [cartItems, setCartItems] = useState<CartItem[]>([]);
+  const [contactInterest, setContactInterest] = useState<ContactInterest>('Compra de libros por volumen');
   const [themePreference, setThemePreference] = useState<ThemePreference>(getInitialThemePreference);
   const [systemPrefersDark, setSystemPrefersDark] = useState(
     () => window.matchMedia('(prefers-color-scheme: dark)').matches
@@ -111,7 +113,7 @@ export function App() {
 
         <TableOfContents onOpenReader={() => setIsReaderOpen(true)} />
 
-        <CorePillars />
+        <CorePillars onSelectContactInterest={setContactInterest} />
 
         {/* <BonusToolkit /> */}
 
@@ -126,7 +128,10 @@ export function App() {
         {/* <FaqSection /> */}
       </main>
 
-      <Footer />
+      <Footer
+        interest={contactInterest}
+        onInterestChange={setContactInterest}
+      />
 
       <ChapterReaderModal
         isOpen={isReaderOpen}

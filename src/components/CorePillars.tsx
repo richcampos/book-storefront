@@ -1,13 +1,29 @@
 import React from 'react';
-import { Presentation, BriefcaseBusiness, Flag, Download, ArrowRight } from 'lucide-react';
+import { Presentation, BriefcaseBusiness, Flag, Download, ArrowRight, LucideIcon } from 'lucide-react';
+import type { ContactInterest } from './Footer';
 
-export const CorePillars: React.FC = () => {
-  const services = [
+interface CorePillarsProps {
+  onSelectContactInterest: (interest: ContactInterest) => void;
+}
+
+interface ServiceProgram {
+  icon: LucideIcon;
+  format: string;
+  title: string;
+  subtitle: string;
+  audience: string;
+  number: string;
+  contactInterest: ContactInterest;
+}
+
+export const CorePillars: React.FC<CorePillarsProps> = ({ onSelectContactInterest }) => {
+  const services: ServiceProgram[] = [
     {
       icon: Presentation,
       format: '60 a 90 min',
       title: 'Conferencia Magistral',
       subtitle: 'La Estrategia del Bogey Inteligente en los Negocios',
+      contactInterest: 'Conferencia Magistral',
       audience:
         'Dirigida a convenciones anuales, consejos de administración, comités directivos, foros empresariales y encuentros del sector asegurador y de industrias de alta exigencia operativa.',
       number: '01',
@@ -17,6 +33,7 @@ export const CorePillars: React.FC = () => {
       format: '4 u 8 horas',
       title: 'Taller Ejecutivo',
       subtitle: 'El Método M.E.T.A. aplicado a la Ejecución Directiva',
+      contactInterest: 'Taller Ejecutivo',
       audience:
         'Dirigido a equipos gerenciales, mandos medios y líderes de proyecto. Protocolos de Lay-up, Recovery y Física de la Humildad. Incluye ejemplar de bolsillo y guía táctica.',
       number: '02',
@@ -26,6 +43,7 @@ export const CorePillars: React.FC = () => {
       format: 'Jornada completa',
       title: 'Experiencia en Campo',
       subtitle: 'Liderazgo y Gestión de Riesgos en el Green',
+      contactInterest: 'Experiencia en Campo',
       audience:
         'Clínica vivencial y recorrido guiado en foursomes para consejos, clientes VIP y directivos (golfistas y no golfistas), con sesión de cierre y reflexión en el Hoyo 19 y kit de campo.',
       number: '03',
@@ -63,9 +81,11 @@ export const CorePillars: React.FC = () => {
           {services.map((service) => {
             const Icon = service.icon;
             return (
-            <div
+            <a
               key={service.number}
-              className="relative bg-white rounded-2xl p-7 border border-obsidian/10 hover:border-vermilion/50 transition-all shadow-card flex flex-col group"
+              href="#contacto"
+              onClick={() => onSelectContactInterest(service.contactInterest)}
+              className="relative bg-white rounded-2xl p-7 border border-obsidian/10 hover:border-vermilion/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-vermilion transition-all shadow-card flex flex-col group"
             >
               <div className="flex items-start justify-between">
                 <div className="w-12 h-12 rounded-xl bg-vermilion-light flex items-center justify-center">
@@ -91,7 +111,7 @@ export const CorePillars: React.FC = () => {
                 <span>Solicitar propuesta</span>
                 <ArrowRight className="w-4 h-4" />
               </div>
-            </div>
+            </a>
             );
           })}
         </div>
