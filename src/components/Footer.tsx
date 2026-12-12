@@ -180,9 +180,11 @@ export const Footer: React.FC<FooterProps> = ({ interest, onInterestChange }) =>
         </div>
 
         <div className="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/50">
-          <span className="font-display font-extrabold text-white tracking-tight">
-            CaRIsma
-          </span>
+          <img
+            src="./logo-carisma-r-07.png"
+            alt="CaRIsma"
+            className="h-10 w-auto max-w-[170px] object-contain"
+          />
           <div className="text-center sm:text-right space-y-1">
             <p>Obra literaria con Derechos de Autor en trámite ante INDAUTOR (folio 03-2026-112312253200-01). <br /> Marca MÉTODO M.E.T.A. en trámite ante el IMPI en Clase 41 (Exp. 3750512).</p>
           </div>

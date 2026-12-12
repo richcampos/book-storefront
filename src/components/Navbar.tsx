@@ -20,17 +20,11 @@ export const Navbar: React.FC<NavbarProps> = ({ isDarkMode, onToggleDarkMode }) 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           {/* Brand Logo */}
           <a href="#" className="flex items-center gap-3 group">
-            <div className="w-9 h-9 rounded-lg bg-obsidian text-alabaster flex items-center justify-center font-display font-extrabold text-sm tracking-tighter group-hover:bg-vermilion transition-colors">
-              C
-            </div>
-            <div className="flex flex-col">
-              <span className="font-display font-extrabold text-base tracking-tight leading-none text-obsidian">
-                CaRIsma
-              </span>
-              <span className="hidden sm:inline text-[11px] text-obsidian/60 font-medium tracking-wider uppercase mt-0.5">
-                Por Ismael Campos Rodríguez
-              </span>
-            </div>
+            <img
+              src={isDarkMode ? "./logo-carisma-r-07.png" : "./logo-carisma-06.png"}
+              alt="CaRIsma"
+              className="h-9 w-auto max-w-[150px] object-contain"
+            />
           </a>
 
           {/* Navigation Links */}
